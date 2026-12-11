@@ -1,0 +1,619 @@
+Order_ID,Order_Date,Month,Game_Title,Genre,Edition,Platform,Country,Region,Customer_Segment,Payment_Method,Quantity,Discount_Pct,Gross_Sales_INR,Net_Sales_INR,Total Profit,Player_Rating
+RSG-10050,24/11/2026,November,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,XBOX SERIES X|S  ,Canada,NORTH AMERICA  ,Core Gamer,UPI / Digital Wallet,1,5.0,1598.43,"₹1,518.51",897.59,4.2
+RSG-10583,2026-10-25,October,L.A. Noire,  detective / thriller ,Special Edition, Xbox Series X|S,Spain,Europe,Casual Player,Credit Card,1,0.0,"₹1,498.46",1498.46,885.74,3.9
+RSG-10083,12/03/2026,March,Red Dead Redemption 2,  action-adventure ,Standard Edition,PlayStation 5,United Kingdom,Europe,Core Gamer,PAYPAL  ,1,0.0,3997.57,3997.57,2362.96,4.1
+RSG-10306,2026-10-09,October,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition, Steam,Chile,South America,Online Subscriber,Debit Card,1,10.0,"₹3,497.75","₹3,147.97",1860.77,4.7
+RSG-10110,2026-08-23,August,Grand Theft Auto V: Premium Edition,Action-Adventure,Special Edition,Steam,USA,North America,Online Subscriber,debit card,1,5.0,INR 2498.1,2373.2,1402.8,
+RSG-10011,13-04-2026,April,Red Dead Redemption 2,Action-Adventure,Standard Edition,PlayStation 4,Australia,,Collector,PayPal,1,0.0,"₹3,997.57","₹3,997.57",2362.96,3.9
+RSG-10269,2026-12-27,December,Grand Theft Auto V: Premium Edition,  action-adventure ,Standard Edition,Xbox Series X|S,  germany ,Europe,Casual Player,CC,1,10.0,INR 2498.1,2248.29,1328.96,4.3
+RSG-10354,2026-09-12,September,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 4,Mexico,North America,Online Subscriber, Debit Card,1,5.0,4997.21,4747.35,2806.16,4.0
+RSG-10329,26/10/2026,October,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,Xbox Series X|S,Italy,  europe ,Core Gamer,PayPal,1,0.0,1598.43,1598.43,944.83,4.7
+RSG-10534,25/02/2026,February,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,Steam,France,Europe,Casual Player,UPI / Digital Wallet,1,10.0,INR 3497.75,3147.97,1860.77,4.1
+RSG-10282,20/01/2026,January,GTA Online: Megalodon Shark Card,  in-game currency ,Digital Pack,PlayStation 4,Spain,Europe,Collector,DEBIT CARD  ,1,5.0,4997.21,4747.35,2806.16,4.6
+RSG-10488,2026-03-28,March,GTA: The Trilogy - Definitive Edition, Action-Adventure,Special Edition,  steam ,USA,NORTH AMERICA  ,,UPI / DIGITAL WALLET  ,1,0.0,3497.75,3497.75,2067.52,4.2
+RSG-10235,15/02/2026,February,Red Dead Redemption 2, Action-Adventure,Ultimate Edition,PlayStation 4,Japan,ASIA  ,Collector,DEBIT CARD  ,1,0.0,3997.57,3997.57,2362.96,4.4
+RSG-10132,2026-04-07,April,GTA: The Trilogy - Definitive Edition,ACTION-ADVENTURE  ,Ultimate Edition,Xbox Series X|S,USA,NORTH AMERICA  ,Collector, Debit Card,1,5.0,3497.75,3322.86,1964.14,3.8
+RSG-10003,02/04/2026,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PC (ROCKSTAR LAUNCHER)  ,France,Europe,Core Gamer,UPI / Digital Wallet,1,10.0,1598.43,1438.58,850.34,4.0
+RSG-10228,11/11/2026,November,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PC (Rockstar Launcher), UAE,Middle East,Collector,PayPal,2,0.0,3196.85,3196.85,1889.66,5.0
+RSG-10577,13/05/2026,May,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,USA,NORTH AMERICA  ,Core Gamer,PayPal,1,0.0,4997.21,4997.21,2953.85,4.4
+RSG-10427,25-05-2026,May,L.A. Noire,Detective / Thriller,Special Edition,Steam,UK  ,EUROPE  ,Core Gamer,Debit Card,1,20.0,1498.46,1198.77,708.59,4.3
+RSG-10185,06-12-2026,December,Red Dead Redemption 2, Action-Adventure,Ultimate Edition,PLAYSTATION 4  ,Australia,Oceania,Collector,Debit Card,1,5.0,3997.57,"₹3,797.69",2244.81,4.7
+RSG-10399,19/02/2026,February,Max Payne 3,THIRD-PERSON SHOOTER  ,Standard Edition,PlayStation 4,india ,  asia ,Casual Player,Debit Card,1,5.0,1298.53,1233.61,729.19,4.5
+RSG-10375,17/01/2026,January,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,PlayStation 4, Japan,Asia,Core Gamer,DEBIT CARD  ,1,0.0,INR 3497.75,INR 3497.75,2067.52,4.4
+RSG-10079,24-05-2026,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam, Australia,Oceania,Online Subscriber,Credit Card,3,0.0,"₹4,795.28",4795.28,2834.49,
+RSG-10248,09/04/2026,April,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Steam,USA  ,,Collector,PayPal,1,0.0,4997.21,4997.21,2953.85,4.0
+RSG-10056,16-04-2026,April,Max Payne 3,  third-person shooter ,Standard Edition,Steam,Canada,  north america ,Core Gamer,UPI,1,15.0,1298.53,"₹1,103.75",652.43,4.3
+RSG-10221,01/10/2026,October,GTA Online: Megalodon Shark Card,  in-game currency ,Digital Pack,PlayStation 5,india ,Asia,Online Subscriber,UPI / Digital Wallet,1,,"₹4,997.21",INR 4997.21,2953.85,4.9
+RSG-10524,2026-01-07,January,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),  india ,Asia,Core Gamer,  credit card ,1,0.0,4997.21,4997.21,2953.85,4.5
+RSG-10249,2026-08-26,August,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),Italy,Europe,Online Subscriber,Credit Card,1,0.0,"₹4,997.21",4997.21,2953.85,4.7
+RSG-10383,11/06/2026,June,Red Dead Redemption 2,ACTION-ADVENTURE  ,Ultimate Edition,PlayStation 4,india ,,Online Subscriber, Debit Card,1,0.0,"₹3,997.57","₹3,997.57",2362.96,4.3
+RSG-10500,23-03-2026,March,Max Payne 3,Third-Person Shooter,Standard Edition,Xbox Series X|S,UK, Europe,Collector, UPI / Digital Wallet,1,0.0,1298.53,"₹1,298.53",767.56,4.6
+RSG-10553,19-09-2026,September,Red Dead Redemption 2,Action-Adventure,Standard Edition, Steam,Mexico,,Collector,  paypal ,1,,INR 3997.57,INR 3997.57,2362.96,4.2
+RSG-10040,04/05/2026,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack, PlayStation 5,ITALY  ,EUROPE  ,Casual Player,Credit Card,1,0.0,1598.43,"₹1,598.43",944.83,4.4
+RSG-10146,2026-03-28,March,Red Dead Redemption 2, Action-Adventure,Ultimate Edition,Steam,  canada , North America,Core Gamer, Debit Card,1,0.0,3997.57,3997.57,2362.96,4.1
+RSG-10378,12-01-2026,January,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,PC (Rockstar Launcher),SOUTH AFRICA  ,Africa,Collector,UPI / Digital Wallet,2,20.0,4996.21,3996.97,2362.61,4.9
+RSG-10078,11/05/2026,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  playstation 5 , Brazil,South America,Collector,UPI / Digital Wallet,1,5.0,1598.43,"₹1,518.51",897.59,3.7
+RSG-10119,2026-02-08,February,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,Xbox Series X|S,Australia,  oceania ,,Credit Card,3,0.0,11992.7,11992.7,7088.88,3.9
+RSG-10401,17-04-2026,April,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition,Steam,UK  ,Europe,Collector,  paypal ,1,10.0,3497.75,3147.97,1860.77,4.6
+RSG-10149,2026-11-15,November,GTA Online: Megalodon Shark Card,IN-GAME CURRENCY  ,Digital Pack,Steam,GERMANY  ,Europe,Collector,PayPal,1,0.0,4997.21,INR 4997.21,2953.85,4.1
+RSG-10332,2026-08-21,August,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PC (Rockstar Launcher),Canada,North America,Online Subscriber,  debit card ,1,20.0,INR 1598.43,1278.74,755.86,4.0
+RSG-10133,2026-08-09,August,Grand Theft Auto V: Premium Edition,Action-Adventure,Ultimate Edition,XBOX SERIES X|S  ,South Korea,Asia,Core Gamer,Debit Card,1,0.0,2498.1,2498.1,1476.63,4.1
+RSG-10216,11-01-2026,January,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,Germany,Europe,Casual Player,  debit card ,1,0.0,"₹4,997.21",4997.21,2953.85,4.3
+RSG-10585,2026-01-23,January,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5, USA,North America,Online Subscriber, PayPal,1,10.0,4997.21,4497.49,2658.47,4.2
+RSG-10438,2026-08-07,August,Red Dead Redemption 2,Action-Adventure,Standard Edition,Steam,Mexico, North America,,Debit Card,1,0.0,3997.57,3997.57,2362.96,4.8
+RSG-10087,09/01/2026,January,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition,PC (Rockstar Launcher),U.S.A.,North America,Online Subscriber,Credit Card,2,5.0,7995.13,INR 7595.37,4489.62,4.3
+RSG-10322,2026-02-17,February,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,  playstation 5 ,France,,Collector,PayPal,1,0.0,INR 3497.75,"₹3,497.75",2067.52,4.6
+RSG-10337,12/07/2026,July,Red Dead Redemption 2,  action-adventure ,Ultimate Edition,Xbox Series X|S,  spain , Europe,Online Subscriber,DEBIT CARD  ,1,10.0,"₹3,997.57",3597.81,2126.67,3.7
+RSG-10077,27/09/2026,September,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  xbox series x|s , USA, North America,Core Gamer,CC,1,0.0,"₹1,598.43",INR 1598.43,944.83,4.7
+RSG-10236,23-12-2026,December,Red Dead Redemption 2, Action-Adventure,Ultimate Edition,Steam,MEXICO  ,North America,Collector,UPI / Digital Wallet,1,0.0,3997.57,3997.57,2362.96,4.2
+RSG-10486,01/04/2026,April,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PlayStation 4,UK,Europe,Core Gamer,PayPal,1,20.0,3997.57,3198.05,1890.37,3.8
+RSG-10278,2026-01-28,January,GTA Online: Megalodon Shark Card, In-Game Currency,Digital Pack,STEAM  ,Saudi Arabia,MIDDLE EAST  ,Online Subscriber,Credit Card,1,20.0,4997.21,3997.77,2363.08,4.2
+RSG-10011,13-04-2026,April,Red Dead Redemption 2,Action-Adventure,Standard Edition,PlayStation 4,Australia,,Collector,PayPal,1,0.0,"₹3,997.57","₹3,997.57",2362.96,3.9
+RSG-10209,16/06/2026,June,Red Dead Redemption 2,Action-Adventure,Standard Edition,  steam ,  italy ,Europe,Casual Player,Debit Card,1,15.0,3997.57,3397.93,2008.52,4.7
+RSG-10466,06/04/2026,April,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Steam,Argentina,South America,Collector,PayPal,2,10.0,9994.41,8994.97,5316.93,3.9
+RSG-10394,24/03/2026,March,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PlayStation 4,MEXICO  ,North America,Online Subscriber,PAYPAL  ,1,15.0,3997.57,3397.93,2008.52,4.0
+RSG-10347,2026-10-07,October,Max Payne 3,THIRD-PERSON SHOOTER  ,Standard Edition,  playstation 5 ,Mexico,,Casual Player, Credit Card,2,5.0,2597.07,INR 2467.21,1458.37,4.6
+RSG-10566,26/07/2026,July,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),  italy ,Europe,Collector,Debit Card,1,20.0,3997.57,3198.05,1890.37,5.0
+RSG-10031,2026-02-28,February,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,  xbox series x|s , Italy,Europe,Casual Player,UPI / DIGITAL WALLET  ,1,20.0,"₹3,497.75","₹2,798.20",1654.02,4.4
+RSG-10574,06/06/2026,June,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),  spain ,Europe,Casual Player,UPI / Digital Wallet,1,10.0,3997.57,INR 3597.81,2126.67,4.5
+RSG-10205,2026-03-10,March,Red Dead Redemption 2,Action-Adventure,Special Edition,PC (Rockstar Launcher),Germany,Europe,Online Subscriber, Credit Card,1,10.0,"₹3,997.57","₹3,597.81",2126.67,4.7
+RSG-10312,24-09-2026,September,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam,Chile,South America,Casual Player,  upi / digital wallet ,1,10.0,1598.43,1438.58,850.34,3.7
+RSG-10512,2026-04-09,April,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,PlayStation 5,Mexico,North America,Core Gamer,Credit Card,1,10.0,INR 2498.1,"₹2,248.29",1328.96,4.7
+RSG-10141,19/04/2026,April,L.A. Noire,Detective / Thriller,Special Edition,Steam, Mexico,NORTH AMERICA  ,Online Subscriber,UPI / Digital Wallet,1,0.0,1498.46,1498.46,885.74,4.4
+RSG-10474,2026-03-21,March,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,Xbox Series X|S,Brazil,South America,Online Subscriber,UPI / Digital Wallet,2,0.0,3196.85,3196.85,1889.66,4.9
+RSG-10578,02-08-2026,August,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),South Korea, Asia,Online Subscriber,  upi / digital wallet ,2,5.0,"₹9,994.41","₹9,494.69",5612.31,4.0
+RSG-10057,13/04/2026,April,Grand Theft Auto V: Premium Edition,  action-adventure ,Standard Edition,Steam,Saudi Arabia,Middle East,Collector,Debit Card,1,10.0,2498.1,INR 2248.29,1328.96,4.0
+RSG-10589,2026-08-04,August,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition,PC (Rockstar Launcher),Argentina,SOUTH AMERICA  ,Collector,Credit Card,3,10.0,INR 11992.7,10793.43,6380.0,4.3
+RSG-10506,02-10-2026,October,Red Dead Redemption 2,ACTION-ADVENTURE  ,Special Edition,PlayStation 4,Mexico,North America,Casual Player,UPI / Digital Wallet,1,,3997.57,INR 3997.57,2362.96,4.9
+RSG-10229,12-02-2026,February,L.A. Noire,Detective / Thriller,Ultimate Edition,PlayStation 5,  canada ,North America,Casual Player,debit card,2,15.0,2996.92,2547.39,1505.76,4.1
+RSG-10210,07-09-2026,September,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 4,FRANCE  ,EUROPE  ,Casual Player,Credit Card,1,0.0,3997.57,"₹3,997.57",2362.96,3.8
+RSG-10025,2026-04-17,April,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),Brazil,South America,Core Gamer,  credit card ,2,0.0,7995.13,INR 7995.13,4725.92,4.4
+RSG-10479,23/01/2026,January,GTA Online: Megalodon Shark Card, In-Game Currency,Digital Pack, Steam,Germany,Europe,Core Gamer,UPI / Digital Wallet,1,15.0,4997.21,"₹4,247.63",2510.77,4.3
+RSG-10369,25/07/2026,July,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition,PlayStation 5, Mexico,North America,Collector,  credit card ,1,10.0,3497.75,"₹3,147.97",1860.77,3.9
+RSG-10362,02-04-2026,April,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PlayStation 4,Australia,Oceania,Collector,  upi / digital wallet ,1,10.0,3997.57,3597.81,2126.67,4.2
+RSG-10364,11/08/2026,August,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),Mexico,North America,Collector,UPI / Digital Wallet,1,10.0,4997.21,"₹4,497.49",2658.47,4.3
+RSG-10469,10/10/2026,October,Bully: Scholarship Edition,Action-Adventure,Ultimate Edition,PLAYSTATION 5  ,  argentina ,South America,Online Subscriber,PayPal,2,0.0,"₹1,597.43",1597.43,944.24,4.6
+RSG-10071,06-11-2026,November,Max Payne 3,Third-Person Shooter,Ultimate Edition,PlayStation 4, Mexico,North America,Collector,Credit Card,1,0.0,1298.53,INR 1298.53,767.56,3.7
+RSG-10353,2026-10-18,October,Grand Theft Auto V: Premium Edition,ACTION-ADVENTURE  ,Standard Edition,Xbox Series X|S, Mexico,NORTH AMERICA  ,Online Subscriber,UPI / Digital Wallet,3,5.0,"₹7,494.31",7119.6,4208.4,4.3
+RSG-10177,09-05-2026,May,Red Dead Redemption 2,Action-Adventure,Special Edition,PC (Rockstar Launcher),  spain , Europe,Casual Player,UPI / DIGITAL WALLET  ,1,15.0,3997.57,3397.93,2008.52,
+RSG-10370,02/09/2026,September,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition,Steam,Chile, South America,Online Subscriber,  credit card ,1,0.0,"₹3,997.57",3997.57,2362.96,
+RSG-10061,02/08/2026,August,Red Dead Redemption 2,Action-Adventure,Standard Edition,PlayStation 4,Mexico,NORTH AMERICA  ,,UPI,3,0.0,11992.7,11992.7,7088.88,4.1
+RSG-10600,2026-10-11,October,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam, Japan,Asia,Casual Player,  paypal ,1,5.0,1598.43,1518.51,897.59,4.8
+RSG-10102,13/05/2026,May,GTA: The Trilogy - Definitive Edition, Action-Adventure,Special Edition,PC (Rockstar Launcher), France, Europe,Collector,PayPal,1,10.0,3497.75,3147.97,1860.77,4.2
+RSG-10204,2026-05-21,May,GTA Online: Megalodon Shark Card,IN-GAME CURRENCY  ,Digital Pack,PlayStation 4,  canada ,North America,Casual Player,UPI,1,0.0,4997.21,4997.21,2953.85,3.8
+RSG-10589,2026-08-04,August,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition,PC (Rockstar Launcher),Argentina,SOUTH AMERICA  ,Collector,Credit Card,3,10.0,INR 11992.7,10793.43,6380.0,4.3
+RSG-10091,09-04-2026,April,GTA: The Trilogy - Definitive Edition,  action-adventure ,Standard Edition,Xbox Series X|S,Germany, Europe,Collector,debit card,1,,"₹3,497.75","₹3,497.75",2067.52,3.8
+RSG-10540,13/07/2026,July,GTA: The Trilogy - Definitive Edition,ACTION-ADVENTURE  ,Special Edition,PlayStation 4,Mexico,North America,Core Gamer,CC,1,0.0,3497.75,3497.75,2067.52,4.4
+RSG-10471,2026-01-04,January,GTA: The Trilogy - Definitive Edition,ACTION-ADVENTURE  ,Special Edition,PlayStation 4,Japan,Asia,Online Subscriber,Debit Card,1,,"₹3,497.75",3497.75,2067.52,4.5
+RSG-10568,2026-10-10,October,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,  pc (rockstar launcher) ,Mexico,North America,Core Gamer,Credit Card,1,0.0,3497.75,"₹3,497.75",2067.52,4.7
+RSG-10030,01/04/2026,April,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Xbox Series X|S,Germany,  europe ,Casual Player,Credit Card,2,10.0,9994.41,INR 8994.97,5316.93,4.6
+RSG-10111,08/05/2026,May,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,South Africa,Africa,Core Gamer,CREDIT CARD  ,2,5.0,9994.41,INR 9494.69,5612.31,4.3
+RSG-10510,17-04-2026,April,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,  steam ,  saudi arabia ,Middle East,Core Gamer,Debit Card,1,20.0,3997.57,3198.05,1890.37,4.6
+RSG-10213,27-10-2026,October,Max Payne 3,Third-Person Shooter,Special Edition, PlayStation 4,UK,Europe,Online Subscriber,UPI / DIGITAL WALLET  ,1,10.0,1298.53,1168.68,690.81,3.9
+RSG-10545,2026-02-18,February,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition,Xbox Series X|S,Mexico,North America,Online Subscriber,Debit Card,1,10.0,3497.75,3147.97,1860.77,4.2
+RSG-10323,24/09/2026,September,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 5,Mexico,North America,Casual Player,  credit card ,1,20.0,3997.57,3198.05,1890.37,3.9
+RSG-10290,26/02/2026,February,GTA Online: Megalodon Shark Card,IN-GAME CURRENCY  ,Digital Pack, PlayStation 5, Japan,Asia,Core Gamer, PayPal,1,15.0,4997.21,4247.63,2510.77,4.6
+RSG-10530,10/11/2026,November,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),South Africa,Africa,Casual Player,  debit card ,1,5.0,3997.57,INR 3797.69,2244.81,4.2
+RSG-10463,14/03/2026,March,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,BRAZIL  ,South America,Online Subscriber,CC,1,0.0,"₹1,598.43",INR 1598.43,944.83,4.0
+RSG-10453,20/10/2026,October,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  xbox series x|s ,Canada,North America,Casual Player,Debit Card,2,5.0,3196.85,3037.01,1795.18,4.0
+RSG-10156,2026-10-23,October,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition,Steam,USA,North America,Online Subscriber,CREDIT CARD  ,1,0.0,3497.75,3497.75,2067.52,4.1
+RSG-10082,2026-10-02,October,Red Dead Online: 55 Gold Bars, In-Game Currency,Digital Pack,Xbox Series X|S,  usa ,,Collector,Credit Card,1,0.0,INR 1598.43,INR 1598.43,944.83,4.0
+RSG-10251,26/08/2026,August,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam,MEXICO  ,North America,Core Gamer,PayPal,3,10.0,4795.28,4315.75,2551.04,4.3
+RSG-10595,2026-04-06,April,Grand Theft Auto V: Premium Edition,Action-Adventure,Ultimate Edition, Xbox Series X|S,MEXICO  ,NORTH AMERICA  ,Online Subscriber,PAYPAL  ,2,20.0,"₹4,996.21",3996.97,2362.61,4.5
+RSG-10239,01-04-2026,April,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,Steam,ARGENTINA  ,South America,Collector, Credit Card,1,,3497.75,3147.97,1860.77,
+RSG-10406,04-09-2026,September,Red Dead Redemption 2,Action-Adventure,Standard Edition,PC (Rockstar Launcher),India,Asia,,UPI,1,0.0,INR 3997.57,INR 3997.57,2362.96,4.0
+RSG-10064,13-12-2026,December,GTA: The Trilogy - Definitive Edition, Action-Adventure,Standard Edition,PlayStation 4,ITALY  ,Europe,Casual Player,Credit Card,2,0.0,6995.49,6995.49,4135.03,4.9
+RSG-10272,12/04/2026,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 5,Chile,South America,Collector,Credit Card,2,0.0,INR 3196.85,3196.85,1889.66,4.3
+RSG-10073,09/01/2026,January,Max Payne 3,Third-Person Shooter,Standard Edition,PC (Rockstar Launcher),Argentina,SOUTH AMERICA  ,, PayPal,3,20.0,3895.6,3116.48,1842.15,4.2
+RSG-10257,04/02/2026,February,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PLAYSTATION 5  ,ARGENTINA  ,South America,Core Gamer,Credit Card,1,5.0,4997.21,INR 4747.35,2806.16,4.4
+RSG-10555,2026-10-24,October,Max Payne 3,Third-Person Shooter,Ultimate Edition,PlayStation 5,  italy , Europe,Casual Player,debit card,1,5.0,1298.53,1233.61,729.19,4.7
+RSG-10336,02/12/2026,December,GTA: The Trilogy - Definitive Edition, Action-Adventure,Standard Edition,Steam,Saudi Arabia,Middle East,Online Subscriber,  upi / digital wallet ,1,0.0,3497.75,"₹3,497.75",2067.52,4.5
+RSG-10579,2026-08-27,August,Red Dead Redemption 2,Action-Adventure,Standard Edition,XBOX SERIES X|S  ,Mexico,,Online Subscriber,PayPal,1,5.0,3997.57,"₹3,797.69",2244.81,4.2
+RSG-10400,12/01/2026,January,GTA: The Trilogy - Definitive Edition,ACTION-ADVENTURE  ,Ultimate Edition,  steam ,India,Asia,Core Gamer,UPI / DIGITAL WALLET  ,1,20.0,3497.75,2798.2,1654.02,4.2
+RSG-10261,14/04/2026,April,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (ROCKSTAR LAUNCHER)  ,Spain,  europe ,Online Subscriber,Debit Card,1,10.0,4997.21,INR 4497.49,2658.47,4.1
+RSG-10136,2026-04-08,April,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,  playstation 5 ,Canada,  north america ,Core Gamer,UPI,1,,"₹1,598.43",INR 1358.66,803.1,4.7
+RSG-10341,03/05/2026,May,Red Dead Redemption 2, Action-Adventure,Special Edition, PlayStation 5, India,  asia ,Collector,PayPal,1,0.0,3997.57,3997.57,2362.96,4.4
+RSG-10111,08/05/2026,May,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,South Africa,Africa,Core Gamer,CREDIT CARD  ,2,5.0,9994.41,INR 9494.69,5612.31,4.3
+RSG-10212,27/10/2026,October,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PC (Rockstar Launcher),Mexico,  north america ,Collector,PayPal,1,,1598.43,1278.74,755.86,4.5
+RSG-10542,07/09/2026,September,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,Xbox Series X|S,UAE, Middle East,Core Gamer,UPI / Digital Wallet,1,10.0,3997.57,INR 3597.81,2126.67,4.5
+RSG-10300,19/03/2026,March,Max Payne 3,Third-Person Shooter,Special Edition,Steam,UK, Europe,Core Gamer,  upi / digital wallet ,2,0.0,2597.07,"₹2,597.07",1535.13,4.4
+RSG-10481,16-07-2026,July,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 5,Canada, North America,Collector,PayPal,1,0.0,INR 1598.43,1598.43,944.83,4.4
+RSG-10007,25-03-2026,March,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,ITALY  ,Europe,Online Subscriber,  paypal ,1,5.0,INR 4997.21,4747.35,2806.16,4.6
+RSG-10105,26/02/2026,February,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,PLAYSTATION 5  ,  uk ,Europe,Core Gamer,PayPal,1,0.0,3497.75,"₹3,497.75",2067.52,4.5
+RSG-10115,20-10-2026,October,GTA: The Trilogy - Definitive Edition,  action-adventure ,Special Edition,PlayStation 4,Spain,  europe ,Online Subscriber,Debit Card,1,0.0,INR 3497.75,3497.75,2067.52,4.2
+RSG-10159,2026-10-16,October,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 4,Canada,North America,Collector,debit card,1,,"₹3,997.57",3997.57,2362.96,4.3
+RSG-10182,2026-08-26,August,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,  playstation 4 ,Spain,Europe,Casual Player,Debit Card,1,0.0,INR 1598.43,1598.43,944.83,4.1
+RSG-10532,2026-05-26,May,Red Dead Redemption 2,Action-Adventure,Special Edition,Xbox Series X|S,Germany,Europe,Online Subscriber,debit card,3,10.0,11992.7,"₹10,793.43",6380.0,4.4
+RSG-10365,2026-12-05,December,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),Saudi Arabia,Middle East,Collector,Debit Card,1,0.0,4997.21,4997.21,2953.85,4.5
+RSG-10178,06-01-2026,January,Grand Theft Auto V: Premium Edition,Action-Adventure,Special Edition,PC (Rockstar Launcher),Mexico,North America,Casual Player,  credit card ,1,10.0,2498.1,2248.29,1328.96,4.7
+RSG-10594,10/10/2026,October,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,  steam ,  india , Asia,Casual Player,Credit Card,1,15.0,"₹3,997.57",3397.93,2008.52,4.9
+RSG-10200,14-03-2026,March,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,  pc (rockstar launcher) ,  canada ,North America,Casual Player,PayPal,1,0.0,"₹4,997.21","₹4,997.21",2953.85,4.7
+RSG-10422,28/01/2026,January,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,Xbox Series X|S,Italy,Europe,Casual Player,PayPal,1,5.0,"₹2,498.10",2373.2,1402.8,4.4
+RSG-10301,2026-08-24,August,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,PC (Rockstar Launcher),Italy,EUROPE  ,Core Gamer,UPI / Digital Wallet,1,0.0,"₹1,598.43",1598.43,944.83,4.5
+RSG-10409,28-10-2026,October,GTA Online: Megalodon Shark Card,IN-GAME CURRENCY  ,Digital Pack,PLAYSTATION 5  ,South Korea,  asia ,,PayPal,1,20.0,4997.21,3997.77,2363.08,3.9
+RSG-10397,2026-06-28,June,Red Dead Redemption 2,Action-Adventure,Special Edition,Steam,Spain,Europe,Core Gamer,UPI / DIGITAL WALLET  ,1,0.0,INR 3997.57,3997.57,2362.96,3.4
+RSG-10287,2026-01-11,January,Red Dead Redemption 2,Action-Adventure,Special Edition,Xbox Series X|S,France,Europe,Collector,UPI / Digital Wallet,2,5.0,7995.13,7595.37,4489.62,4.4
+RSG-10258,10/07/2026,July,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam, Italy,EUROPE  ,Core Gamer,CC,1,10.0,1598.43,1438.58,850.34,4.9
+RSG-10260,15-10-2026,October,Red Dead Redemption 2,  action-adventure ,Ultimate Edition,PlayStation 4,Spain,  europe ,Online Subscriber,UPI / DIGITAL WALLET  ,1,10.0,INR 3997.57,3597.81,2126.67,4.0
+RSG-10056,16-04-2026,April,Max Payne 3,  third-person shooter ,Standard Edition,Steam,Canada,  north america ,Core Gamer,UPI,1,15.0,1298.53,"₹1,103.75",652.43,4.3
+RSG-10043,2026-06-03,June,GTA: The Trilogy - Definitive Edition,ACTION-ADVENTURE  ,Standard Edition,Xbox Series X|S,Japan,Asia,Core Gamer,UPI,1,5.0,INR 3497.75,3322.86,1964.14,4.5
+RSG-10074,10/05/2026,May,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 5,  saudi arabia ,Middle East,Collector,UPI / Digital Wallet,1,0.0,3997.57,3997.57,2362.96,4.5
+RSG-10538,11-09-2026,September,L.A. Noire,Detective / Thriller,Special Edition,PC (Rockstar Launcher),Mexico,North America,Online Subscriber,PayPal,2,5.0,INR 2996.92,2847.08,1682.91,5.0
+RSG-10067,13/07/2026,July,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,Xbox Series X|S,Mexico,NORTH AMERICA  ,Online Subscriber, PayPal,1,20.0,2498.1,1998.48,1181.3,5.0
+RSG-10012,19-09-2026,September,Red Dead Online: 55 Gold Bars, In-Game Currency,Digital Pack, PlayStation 5,Chile,South America,Core Gamer,  credit card ,1,0.0,INR 1598.43,INR 1598.43,944.83,3.9
+RSG-10164,07-09-2026,September,Red Dead Redemption 2,Action-Adventure,Special Edition,Steam,Mexico,North America,Collector, PayPal,1,5.0,"₹3,997.57",3797.69,2244.81,4.5
+RSG-10444,05/03/2026,March,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,Xbox Series X|S,UK  ,Europe,Online Subscriber,PayPal,1,10.0,3997.57,3597.81,2126.67,4.0
+RSG-10211,09/03/2026,March,Red Dead Online: 55 Gold Bars, In-Game Currency,Digital Pack,Steam,USA,North America,Collector,PayPal,1,5.0,"₹1,598.43",1518.51,897.59,4.3
+RSG-10333,2026-08-19,August,Red Dead Redemption 2,Action-Adventure,Special Edition,PC (Rockstar Launcher),india ,Asia,Online Subscriber,UPI / DIGITAL WALLET  ,1,5.0,3997.57,3797.69,2244.81,4.2
+RSG-10084,2026-06-25,June,GTA Online: Megalodon Shark Card,IN-GAME CURRENCY  ,Digital Pack,PlayStation 4,Mexico,NORTH AMERICA  ,Online Subscriber,UPI / DIGITAL WALLET  ,2,10.0,9994.41,8994.97,5316.93,3.9
+RSG-10279,2026-05-16,May,Red Dead Redemption 2,ACTION-ADVENTURE  ,Special Edition,Steam,South Korea,ASIA  ,Core Gamer,Credit Card,3,0.0,"₹11,992.70",11992.7,7088.88,4.4
+RSG-10449,18-10-2026,October,Red Dead Online: 55 Gold Bars,  in-game currency ,Digital Pack,XBOX SERIES X|S  ,india ,Asia,Casual Player,UPI,1,10.0,1598.43,"₹1,438.58",850.34,4.0
+RSG-10080,2026-05-04,May,Bully: Scholarship Edition,Action-Adventure,Standard Edition,PlayStation 5,  india ,Asia,Core Gamer,PayPal,1,10.0,798.71,718.84,424.91,4.3
+RSG-10024,19-08-2026,August,Red Dead Redemption 2,ACTION-ADVENTURE  ,Ultimate Edition,Xbox Series X|S,USA,North America,Casual Player,UPI,1,20.0,3997.57,"₹3,198.05",1890.37,4.4
+RSG-10288,2026-10-22,October,GTA: The Trilogy - Definitive Edition, Action-Adventure,Ultimate Edition,PC (ROCKSTAR LAUNCHER)  ,  japan ,Asia,Core Gamer,CC,3,,INR 10493.24,10493.24,6202.55,4.1
+RSG-10302,13-10-2026,October,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,STEAM  ,Japan,Asia,Online Subscriber,PAYPAL  ,1,0.0,4997.21,INR 4997.21,2953.85,4.4
+RSG-10281,09-03-2026,March,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 4, Australia,  oceania ,Collector,Debit Card,1,5.0,INR 3997.57,3797.69,2244.81,4.5
+RSG-10245,2026-05-24,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack, PlayStation 5, Germany,Europe,Core Gamer,PayPal,2,10.0,3196.85,2877.17,1700.7,4.3
+RSG-10291,22/04/2026,April,Bully: Scholarship Edition,Action-Adventure,Standard Edition,Steam,Mexico,NORTH AMERICA  ,Collector,Debit Card,1,0.0,798.71,798.71,472.12,4.0
+RSG-10330,17-05-2026,May,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition,XBOX SERIES X|S  ,France,,Online Subscriber,  debit card ,1,15.0,3997.57,3397.93,2008.52,4.7
+RSG-10138,2026-08-19,August,L.A. Noire,Detective / Thriller,Standard Edition,  steam ,United Kingdom,Europe,Collector,PayPal,1,0.0,1498.46,1498.46,885.74,4.7
+RSG-10189,20/05/2026,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Xbox Series X|S,CANADA  ,North America,Core Gamer,CREDIT CARD  ,1,0.0,1598.43,1598.43,944.83,3.9
+RSG-10166,12-08-2026,August,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition,Xbox Series X|S, Mexico, North America,Core Gamer,UPI / Digital Wallet,1,10.0,3997.57,3597.81,2126.67,4.2
+RSG-10297,28/04/2026,April,Red Dead Redemption 2, Action-Adventure,Special Edition,PlayStation 4,  usa ,North America,Core Gamer,PayPal,2,0.0,"₹7,995.13","₹7,995.13",4725.92,4.2
+RSG-10010,2026-01-20,January,L.A. Noire,Detective / Thriller,Ultimate Edition, PC (Rockstar Launcher),USA,North America,Online Subscriber,  credit card ,1,10.0,INR 1498.46,1348.62,797.17,4.5
+RSG-10197,27/04/2026,April,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 4,UK,EUROPE  ,Core Gamer,DEBIT CARD  ,1,20.0,INR 4997.21,3997.77,2363.08,4.1
+RSG-10232,2026-03-19,March,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 5,Canada,North America,Casual Player,  debit card ,1,,INR 1598.43,"₹1,598.43",944.83,4.5
+RSG-10320,17/05/2026,May,GTA: The Trilogy - Definitive Edition,  action-adventure ,Standard Edition,Steam,Brazil,South America,Collector,  paypal ,1,10.0,INR 3497.75,INR 3147.97,1860.77,3.8
+RSG-10182,2026-08-26,August,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,  playstation 4 ,Spain,Europe,Casual Player,Debit Card,1,0.0,INR 1598.43,1598.43,944.83,4.1
+RSG-10266,2026-08-03,August,L.A. Noire,Detective / Thriller,Special Edition, PlayStation 5,Italy,Europe,Core Gamer,Credit Card,2,5.0,INR 2996.92,2847.08,1682.91,4.8
+RSG-10085,08/10/2026,October,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,PlayStation 5,Mexico,NORTH AMERICA  ,Online Subscriber,Credit Card,1,15.0,2498.1,2123.39,1255.14,4.1
+RSG-10175,2026-03-10,March,Bully: Scholarship Edition,Action-Adventure,Special Edition, Steam,Mexico,  north america ,Collector,CC,1,10.0,798.71,INR 718.84,424.91,4.3
+RSG-10548,26-01-2026,January,GTA Online: Megalodon Shark Card,  in-game currency ,Digital Pack,Steam,Italy,Europe,Collector, UPI / Digital Wallet,1,5.0,"₹4,997.21","₹4,747.35",2806.16,4.2
+RSG-10219,16-04-2026,April,Red Dead Redemption 2,Action-Adventure,Standard Edition,PLAYSTATION 5  ,Mexico,North America,Collector, Credit Card,2,0.0,7995.13,7995.13,4725.92,4.1
+RSG-10317,13-03-2026,March,Red Dead Redemption 2,  action-adventure ,Standard Edition,XBOX SERIES X|S  ,MEXICO  ,North America,Casual Player,DEBIT CARD  ,1,15.0,"₹3,997.57",3397.93,2008.52,3.7
+RSG-10491,2026-04-26,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Xbox Series X|S,Mexico,North America,Casual Player,UPI / Digital Wallet,1,0.0,1598.43,"₹1,598.43",944.83,4.3
+RSG-10391,2026-06-04,June,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),Mexico,North America,Collector,PayPal,1,0.0,INR 4997.21,4997.21,2953.85,4.1
+RSG-10214,15/09/2026,September,Red Dead Redemption 2,ACTION-ADVENTURE  ,Special Edition,Steam,Argentina,SOUTH AMERICA  ,Collector,PayPal,1,10.0,3997.57,INR 3597.81,2126.67,
+RSG-10154,09/02/2026,February,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,  xbox series x|s ,  canada ,North America,Core Gamer,UPI / Digital Wallet,1,10.0,INR 3497.75,3147.97,1860.77,5.0
+RSG-10076,28/07/2026,July,Red Dead Online: 55 Gold Bars, In-Game Currency,Digital Pack, PC (Rockstar Launcher),Chile,South America,Core Gamer,debit card,1,0.0,1598.43,1598.43,944.83,4.4
+RSG-10093,09-03-2026,March,Max Payne 3,THIRD-PERSON SHOOTER  ,Standard Edition,PlayStation 4,  mexico ,North America,Collector,Credit Card,1,5.0,1298.53,"₹1,233.61",729.19,
+RSG-10431,14-04-2026,April,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,Steam,Mexico,NORTH AMERICA  ,Casual Player,PayPal,1,10.0,"₹3,997.57",3597.81,2126.67,4.1
+RSG-10069,03-12-2026,December,Bully: Scholarship Edition,Action-Adventure,Special Edition,PlayStation 5,USA  ,North America,Collector,UPI,1,0.0,798.71,798.71,472.12,4.0
+RSG-10016,12-10-2026,October,Red Dead Redemption 2,Action-Adventure,Standard Edition,Xbox Series X|S,Chile,South America,Core Gamer, UPI / Digital Wallet,1,15.0,3997.57,3397.93,2008.52,4.4
+RSG-10193,19-10-2026,October,L.A. Noire,DETECTIVE / THRILLER  ,Ultimate Edition,Steam,Spain,Europe,Core Gamer,Debit Card,2,0.0,2996.92,2996.92,1771.48,4.3
+RSG-10376,2026-10-28,October,Red Dead Redemption 2,Action-Adventure,Ultimate Edition, PC (Rockstar Launcher),Chile,South America,Online Subscriber,  paypal ,2,10.0,7995.13,7195.62,4253.33,4.3
+RSG-10089,12/03/2026,March,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition,PlayStation 5,Mexico,North America,Casual Player,CC,2,5.0,INR 6995.49,INR 6645.72,3928.29,4.3
+RSG-10519,24/03/2026,March,GTA: The Trilogy - Definitive Edition, Action-Adventure,Standard Edition,PC (Rockstar Launcher),  france ,Europe,Core Gamer,PayPal,2,0.0,INR 6995.49,6995.49,4135.03,3.7
+RSG-10118,09-09-2026,September,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam,india ,ASIA  ,Core Gamer,PayPal,1,5.0,1598.43,INR 1518.51,897.59,4.4
+RSG-10410,17-09-2026,September,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,  canada ,North America,Core Gamer,  upi / digital wallet ,1,15.0,INR 4997.21,4247.63,2510.77,
+RSG-10435,2026-09-09,September,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam,  germany ,Europe,Casual Player, UPI / Digital Wallet,1,10.0,1598.43,1438.58,850.34,5.0
+RSG-10034,2026-01-08,January,Grand Theft Auto V: Premium Edition,  action-adventure ,Standard Edition,PlayStation 5,France,Europe,Core Gamer,Credit Card,3,,INR 7494.31,5995.45,3543.91,4.6
+RSG-10001,21-05-2026,May,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,PC (ROCKSTAR LAUNCHER)  ,  south korea ,Asia,Collector,UPI / Digital Wallet,1,0.0,2498.1,INR 2498.1,1476.63,4.9
+RSG-10119,2026-02-08,February,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,Xbox Series X|S,Australia,  oceania ,,Credit Card,3,0.0,11992.7,11992.7,7088.88,3.9
+RSG-10554,2026-01-25,January,GTA: The Trilogy - Definitive Edition, Action-Adventure,Ultimate Edition,Steam,USA  , North America,Online Subscriber,UPI / DIGITAL WALLET  ,1,10.0,3497.75,3147.97,1860.77,4.4
+RSG-10370,02/09/2026,September,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition,Steam,Chile, South America,Online Subscriber,  credit card ,1,0.0,"₹3,997.57",3997.57,2362.96,
+RSG-10356,2026-03-27,March,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,Saudi Arabia,Middle East,Casual Player,PayPal,1,0.0,"₹4,997.21",4997.21,2953.85,3.6
+RSG-10454,20-05-2026,May,L.A. Noire,  detective / thriller ,Special Edition,XBOX SERIES X|S  ,  brazil ,South America,Collector,Debit Card,1,,"₹1,498.46",1498.46,885.74,
+RSG-10552,05-04-2026,April,GTA: The Trilogy - Definitive Edition,Action-Adventure,Standard Edition,  xbox series x|s ,India,Asia,Casual Player,DEBIT CARD  ,1,5.0,3497.75,3322.86,1964.14,4.2
+RSG-10023,2026-02-05,February,L.A. Noire,Detective / Thriller,Standard Edition,PlayStation 4,Italy,Europe,Collector,Debit Card,1,0.0,"₹1,498.46",1498.46,885.74,3.8
+RSG-10473,2026-10-10,October,Red Dead Online: 55 Gold Bars,  in-game currency ,Digital Pack,PC (Rockstar Launcher),Spain,Europe,Collector,Debit Card,3,10.0,4795.28,4315.75,2551.04,4.0
+RSG-10117,25/03/2026,March,Max Payne 3,Third-Person Shooter,Standard Edition, Xbox Series X|S,United Kingdom,  europe ,Online Subscriber,UPI / DIGITAL WALLET  ,1,0.0,1298.53,1298.53,767.56,4.1
+RSG-10090,22/02/2026,February,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 5,SPAIN  ,EUROPE  ,Online Subscriber,PayPal,1,5.0,INR 1598.43,1518.51,897.59,4.8
+RSG-10183,2026-12-04,December,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 4, UK,Europe,Casual Player,UPI / Digital Wallet,1,0.0,4997.21,4997.21,2953.85,4.2
+RSG-10496,25/06/2026,June,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Xbox Series X|S,UK, Europe,Collector, PayPal,1,0.0,INR 4997.21,4997.21,2953.85,4.9
+RSG-10412,2026-01-12,January,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  playstation 4 ,U.S.A.,North America,Collector,debit card,2,0.0,3196.85,INR 3196.85,1889.66,4.3
+RSG-10019,27/06/2026,June,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),CANADA  ,North America,Casual Player,CREDIT CARD  ,3,20.0,14991.62,11993.3,7089.24,3.7
+RSG-10429,2026-09-16,September,Red Dead Redemption 2, Action-Adventure,Standard Edition,Steam,Spain,Europe,Collector,Debit Card,1,10.0,3997.57,3597.81,2126.67,4.2
+RSG-10536,18-06-2026,June,GTA Online: Megalodon Shark Card,  in-game currency ,Digital Pack,Steam,SAUDI ARABIA  ,Middle East,Online Subscriber,UPI / Digital Wallet,1,15.0,INR 4997.21,4247.63,2510.77,4.4
+RSG-10145,2026-06-03,June,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,  chile ,,Collector,CC,3,10.0,4795.28,"₹4,315.75",2551.04,4.9
+RSG-10303,06-08-2026,August,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack, Xbox Series X|S,MEXICO  ,North America,Collector,  paypal ,1,5.0,INR 1598.43,1518.51,897.59,3.6
+RSG-10566,26/07/2026,July,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),  italy ,Europe,Collector,Debit Card,1,20.0,3997.57,3198.05,1890.37,5.0
+RSG-10558,05-10-2026,October,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition, PlayStation 5,France,Europe,,UPI,1,5.0,3497.75,3322.86,1964.14,5.0
+RSG-10426,02-05-2026,May,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 4,Spain,Europe,Collector,  upi / digital wallet ,1,5.0,INR 3997.57,INR 3797.69,2244.81,4.7
+RSG-10273,06-05-2026,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Xbox Series X|S,Mexico,North America,Core Gamer,UPI / DIGITAL WALLET  ,1,10.0,1598.43,INR 1438.58,850.34,4.9
+RSG-10262,09/11/2026,November,GTA: The Trilogy - Definitive Edition,ACTION-ADVENTURE  ,Standard Edition,  xbox series x|s ,Italy,Europe,Casual Player,Debit Card,1,0.0,"₹3,497.75",3497.75,2067.52,4.6
+RSG-10363,13/05/2026,May,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,Xbox Series X|S,Canada,North America,Casual Player,Credit Card,3,0.0,INR 7494.31,"₹7,494.31",4429.89,3.5
+RSG-10430,03/03/2026,March,Max Payne 3,  third-person shooter ,Special Edition,PC (Rockstar Launcher),South Korea,Asia,Casual Player,Debit Card,1,0.0,1298.53,"₹1,298.53",767.56,4.4
+RSG-10168,2026-12-21,December,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition, PC (Rockstar Launcher),Chile, South America,Core Gamer, PayPal,1,0.0,3497.75,"₹3,497.75",2067.52,
+RSG-10055,25/04/2026,April,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,  playstation 5 ,Australia, Oceania,Online Subscriber,Debit Card,1,10.0,2498.1,2248.29,1328.96,4.8
+RSG-10442,16-07-2026,July,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,  uk ,EUROPE  ,Online Subscriber,PAYPAL  ,2,10.0,INR 3196.85,"₹2,877.17",1700.7,4.0
+RSG-10047,04/10/2026,October,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),INDIA  , Asia,Online Subscriber,PayPal,1,5.0,"₹4,997.21",INR 4747.35,2806.16,4.2
+RSG-10094,04-12-2026,December,Max Payne 3, Third-Person Shooter,Special Edition,STEAM  ,  argentina ,South America,Collector,PayPal,1,0.0,"₹1,298.53",1298.53,767.56,4.0
+RSG-10305,05/04/2026,April,Max Payne 3,Third-Person Shooter,Standard Edition,PlayStation 4,Italy, Europe,Core Gamer,Credit Card,2,10.0,INR 2597.07,INR 2337.36,1381.61,4.0
+RSG-10109,2026-05-20,May,Grand Theft Auto V: Premium Edition,  action-adventure ,Standard Edition,Steam,Mexico,North America,Online Subscriber,  upi / digital wallet ,1,5.0,INR 2498.1,"₹2,373.20",1402.8,4.4
+RSG-10293,12/12/2026,December,GTA: The Trilogy - Definitive Edition,Action-Adventure,Standard Edition,PlayStation 4,  uae ,Middle East,Casual Player,UPI / Digital Wallet,1,10.0,3497.75,3147.97,1860.77,4.3
+RSG-10196,23/05/2026,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam,India,Asia,Collector,Debit Card,1,0.0,1598.43,"₹1,598.43",944.83,4.5
+RSG-10213,27-10-2026,October,Max Payne 3,Third-Person Shooter,Special Edition, PlayStation 4,UK,Europe,Online Subscriber,UPI / DIGITAL WALLET  ,1,10.0,1298.53,1168.68,690.81,3.9
+RSG-10514,2026-11-16,November,Red Dead Redemption 2,Action-Adventure,Standard Edition,Xbox Series X|S,Canada,NORTH AMERICA  ,Online Subscriber,  upi / digital wallet ,2,0.0,7995.13,7995.13,4725.92,4.2
+RSG-10468,2026-01-08,January,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Xbox Series X|S,ITALY  , Europe,Collector,UPI / DIGITAL WALLET  ,2,15.0,INR 9994.41,8495.25,5021.54,3.8
+RSG-10371,04/02/2026,February,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,STEAM  ,  italy ,Europe,Core Gamer,UPI / DIGITAL WALLET  ,2,0.0,"₹3,196.85",3196.85,1889.66,4.2
+RSG-10408,2026-04-22,April,L.A. Noire, Detective / Thriller,Ultimate Edition,PC (Rockstar Launcher),UK,  europe ,Collector,PayPal,1,0.0,"₹1,498.46",1498.46,885.74,4.5
+RSG-10008,2026-02-09,February,Red Dead Redemption 2,Action-Adventure,Standard Edition,PlayStation 5,Mexico,NORTH AMERICA  ,Collector, Credit Card,1,0.0,INR 3997.57,3997.57,2362.96,4.4
+RSG-10413,2026-07-26,July,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,PlayStation 5,MEXICO  ,  north america ,Core Gamer,  credit card ,2,0.0,6995.49,6995.49,4135.03,4.6
+RSG-10424,19-04-2026,April,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 5, Spain,  europe ,Casual Player,PAYPAL  ,2,20.0,"₹7,995.13",6396.11,3780.74,4.9
+RSG-10285,15/03/2026,March,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition, Steam,UK,Europe,Collector,DEBIT CARD  ,1,10.0,INR 3997.57,INR 3597.81,2126.67,4.4
+RSG-10276,17/04/2026,April,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,  playstation 5 ,France,  europe ,Core Gamer,PayPal,2,0.0,9994.41,9994.41,5907.7,4.5
+RSG-10582,06-01-2026,January,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,USA,North America,Online Subscriber,Credit Card,1,0.0,"₹1,598.43",1598.43,944.83,4.5
+RSG-10070,2026-10-12,October,L.A. Noire,Detective / Thriller,Standard Edition,PlayStation 5,South Africa,AFRICA  ,Collector,PayPal,1,10.0,"₹1,498.46",1348.62,797.17,4.5
+RSG-10265,2026-07-09,July,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,PlayStation 5,Germany,  europe ,Core Gamer,  debit card ,1,5.0,1598.43,1518.51,897.59,5.0
+RSG-10433,13/03/2026,March,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack, PlayStation 5,South Korea,Asia,Collector,  credit card ,1,5.0,INR 1598.43,1518.51,897.59,4.6
+RSG-10299,2026-05-11,May,Bully: Scholarship Edition,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),Germany,  europe ,Casual Player,UPI / Digital Wallet,1,,₹798.71,718.84,424.91,4.2
+RSG-10250,05-08-2026,August,GTA: The Trilogy - Definitive Edition,  action-adventure ,Standard Edition,  steam ,  uk ,Europe,Collector,CC,1,10.0,3497.75,INR 3147.97,1860.77,4.1
+RSG-10573,09/09/2026,September,GTA: The Trilogy - Definitive Edition,ACTION-ADVENTURE  ,Standard Edition,PC (Rockstar Launcher),Italy,EUROPE  ,Collector,CC,1,5.0,"₹3,497.75","₹3,322.86",1964.14,4.4
+RSG-10275,2026-11-16,November,Red Dead Redemption 2, Action-Adventure,Ultimate Edition,Xbox Series X|S,Mexico,North America,Core Gamer,DEBIT CARD  ,1,0.0,"₹3,997.57","₹3,997.57",2362.96,4.3
+RSG-10150,28/09/2026,September,GTA: The Trilogy - Definitive Edition,Action-Adventure,Standard Edition,PC (Rockstar Launcher),Mexico,North America,Collector,Debit Card,3,15.0,10493.24,INR 8919.25,5272.17,4.1
+RSG-10125,2026-07-12,July,Red Dead Redemption 2, Action-Adventure,Ultimate Edition,  steam ,Germany,,Online Subscriber,  upi / digital wallet ,1,5.0,INR 3997.57,"₹3,797.69",2244.81,4.4
+RSG-10470,2026-10-16,October,Bully: Scholarship Edition,Action-Adventure,Ultimate Edition,PlayStation 4, UK,Europe,Collector,PAYPAL  ,1,5.0,INR 798.71,INR 758.78,448.51,4.5
+RSG-10531,18/05/2026,May,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),UK  ,Europe,Collector,Debit Card,1,20.0,3497.75,"₹2,798.20",1654.02,4.2
+RSG-10186,04/10/2026,October,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,STEAM  ,  italy ,Europe,Collector,DEBIT CARD  ,1,15.0,INR 1598.43,1358.66,803.1,4.3
+RSG-10334,11/01/2026,January,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,Steam,UK,EUROPE  ,Casual Player,Credit Card,1,10.0,3497.75,"₹3,147.97",1860.77,4.3
+RSG-10313,2026-07-13,July,GTA Online: Megalodon Shark Card, In-Game Currency,Digital Pack,PlayStation 4,UK,EUROPE  ,Casual Player,PAYPAL  ,1,0.0,4997.21,4997.21,2953.85,5.0
+RSG-10478,02-03-2026,March,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),France, Europe,Online Subscriber,PayPal,1,15.0,4997.21,4247.63,2510.77,4.9
+RSG-10311,10/08/2026,August,L.A. Noire,DETECTIVE / THRILLER  ,Ultimate Edition,PC (Rockstar Launcher),  chile ,SOUTH AMERICA  ,Core Gamer,DEBIT CARD  ,1,,1498.46,"₹1,423.54",841.45,4.1
+RSG-10350,06/04/2026,April,Red Dead Redemption 2,  action-adventure ,Standard Edition,PlayStation 4,South Korea,Asia,Casual Player,Debit Card,2,10.0,7995.13,7195.62,4253.33,4.5
+RSG-10032,12-09-2026,September,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 5,Spain, Europe,Core Gamer,PayPal,1,0.0,INR 1598.43,1598.43,944.83,4.6
+RSG-10587,15-05-2026,May,Red Dead Redemption 2, Action-Adventure,Ultimate Edition,Xbox Series X|S,Canada,NORTH AMERICA  ,Core Gamer,UPI,1,0.0,"₹3,997.57",3997.57,2362.96,3.9
+RSG-10507,06/09/2026,September,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,  playstation 4 , Germany,Europe,Online Subscriber,Credit Card,1,0.0,"₹3,997.57",3997.57,2362.96,
+RSG-10569,2026-08-13,August,Grand Theft Auto V: Premium Edition,  action-adventure ,Ultimate Edition,  steam ,Japan,Asia,Online Subscriber,Credit Card,1,10.0,"₹2,498.10",2248.29,1328.96,4.0
+RSG-10487,2026-12-10,December,Red Dead Online: 55 Gold Bars,  in-game currency ,Digital Pack,Steam,  italy ,Europe,Online Subscriber,UPI / Digital Wallet,2,0.0,3196.85,3196.85,1889.66,4.2
+RSG-10142,2026-04-03,April,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 4, Mexico, North America,Casual Player,Credit Card,1,5.0,INR 4997.21,4747.35,2806.16,4.2
+RSG-10020,2026-04-26,April,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,Steam,Germany,  europe ,Collector,  credit card ,1,0.0,3997.57,3997.57,2362.96,4.3
+RSG-10173,08/04/2026,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack, PC (Rockstar Launcher),MEXICO  ,North America,Online Subscriber,UPI,1,0.0,"₹1,598.43",1598.43,944.83,3.8
+RSG-10484,27/12/2026,December,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,PLAYSTATION 5  ,Australia,Oceania,Core Gamer,debit card,1,0.0,"₹1,598.43",1598.43,944.83,4.6
+RSG-10483,2026-03-18,March,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),Italy,Europe,Casual Player,  debit card ,2,20.0,9994.41,"₹7,995.53",4726.16,4.4
+RSG-10026,05-06-2026,June,Red Dead Redemption 2,  action-adventure ,Special Edition, PlayStation 5,Mexico,North America,Online Subscriber,CREDIT CARD  ,2,15.0,7995.13,6795.86,4017.03,
+RSG-10447,25/05/2026,May,Red Dead Redemption 2,Action-Adventure,Special Edition,Xbox Series X|S,United Kingdom,Europe,Core Gamer,UPI,3,10.0,11992.7,10793.43,6380.0,3.8
+RSG-10590,2026-07-20,July,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,PlayStation 4,France,,Collector, Debit Card,1,0.0,"₹1,598.43",1598.43,944.83,3.9
+RSG-10285,15/03/2026,March,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition, Steam,UK,Europe,Collector,DEBIT CARD  ,1,10.0,INR 3997.57,INR 3597.81,2126.67,4.4
+RSG-10319,28-06-2026,June,Max Payne 3,  third-person shooter ,Standard Edition,PlayStation 5,india ,,Online Subscriber,DEBIT CARD  ,1,20.0,"₹1,298.53",1038.83,614.05,4.1
+RSG-10246,2026-02-11,February,GTA Online: Megalodon Shark Card,  in-game currency ,Digital Pack,STEAM  ,India,ASIA  ,Casual Player,UPI,1,0.0,4997.21,4997.21,2953.85,4.1
+RSG-10339,03/07/2026,July,GTA: The Trilogy - Definitive Edition,ACTION-ADVENTURE  ,Ultimate Edition,PC (Rockstar Launcher),  spain ,EUROPE  ,Online Subscriber,PayPal,1,5.0,3497.75,3322.86,1964.14,3.4
+RSG-10155,03/02/2026,February,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition,STEAM  ,USA,North America,Online Subscriber,UPI / Digital Wallet,1,15.0,"₹3,997.57",3397.93,2008.52,5.0
+RSG-10127,2026-05-01,May,Red Dead Redemption 2,ACTION-ADVENTURE  ,Ultimate Edition,Xbox Series X|S,Italy,Europe,Online Subscriber,UPI / DIGITAL WALLET  ,1,10.0,3997.57,3597.81,2126.67,4.4
+RSG-10368,2026-03-18,March,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 4,india ,  asia ,,CC,2,0.0,9994.41,INR 9994.41,5907.7,4.4
+RSG-10114,05/03/2026,March,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,STEAM  ,Mexico,North America,Collector,Debit Card,1,5.0,1598.43,1518.51,897.59,4.9
+RSG-10174,25-08-2026,August,Max Payne 3,THIRD-PERSON SHOOTER  ,Special Edition,Steam,Japan,Asia,Online Subscriber,DEBIT CARD  ,1,5.0,1298.53,1233.61,729.19,4.6
+RSG-10058,2026-08-10,August,GTA Online: Megalodon Shark Card,  in-game currency ,Digital Pack,Steam,Japan,  asia ,Online Subscriber,UPI / Digital Wallet,2,0.0,9994.41,9994.41,5907.7,3.9
+RSG-10345,17-06-2026,June,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Xbox Series X|S,Spain,Europe,Core Gamer,PayPal,2,20.0,3196.85,"₹2,557.48",1511.73,4.5
+RSG-10223,21/03/2026,March,Red Dead Online: 55 Gold Bars,  in-game currency ,Digital Pack,PC (Rockstar Launcher),MEXICO  ,North America,Collector,DEBIT CARD  ,1,10.0,"₹1,598.43",1438.58,850.34,4.7
+RSG-10018,2026-05-13,May,Red Dead Redemption 2,ACTION-ADVENTURE  ,Ultimate Edition,PlayStation 4,Mexico,NORTH AMERICA  ,Casual Player,PayPal,1,20.0,"₹3,997.57","₹3,198.05",1890.37,4.2
+RSG-10321,08/10/2026,October,Grand Theft Auto V: Premium Edition,Action-Adventure,Ultimate Edition,PlayStation 5,  argentina ,South America,Core Gamer, Credit Card,1,,"₹2,498.10","₹2,248.29",1328.96,4.9
+RSG-10256,21-03-2026,March,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam,UAE,  middle east ,,Debit Card,3,0.0,4795.28,4795.28,2834.49,4.7
+RSG-10328,03-04-2026,April,GTA Online: Megalodon Shark Card,  in-game currency ,Digital Pack,STEAM  ,France, Europe,Online Subscriber,PayPal,2,15.0,INR 9994.41,8495.25,5021.54,4.7
+RSG-10592,25/04/2026,April,L.A. Noire,Detective / Thriller,Standard Edition,PlayStation 4,Spain,Europe,Casual Player,UPI / Digital Wallet,1,5.0,1498.46,1423.54,841.45,4.7
+RSG-10191,2026-03-19,March,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,PC (Rockstar Launcher), Canada,North America,Casual Player,debit card,2,5.0,INR 3196.85,3037.01,1795.18,4.9
+RSG-10342,21-06-2026,June,Max Payne 3,Third-Person Shooter,Special Edition,Steam,Mexico,North America,Casual Player,CC,2,0.0,INR 2597.07,2597.07,1535.13,4.5
+RSG-10544,2026-05-23,May,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 5,  uk ,  europe ,Online Subscriber,  upi / digital wallet ,1,10.0,INR 3997.57,3597.81,2126.67,3.7
+RSG-10292,28-05-2026,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PC (Rockstar Launcher),  mexico ,,Collector,PayPal,2,15.0,3196.85,2717.33,1606.21,4.5
+RSG-10095,14-11-2026,November,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,Spain,EUROPE  ,, Debit Card,1,10.0,1598.43,"₹1,438.58",850.34,4.1
+RSG-10181,23/03/2026,March,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),Chile,South America,Casual Player,PayPal,1,20.0,INR 3997.57,3198.05,1890.37,4.5
+RSG-10396,12-10-2026,October,Grand Theft Auto V: Premium Edition,ACTION-ADVENTURE  ,Special Edition,PLAYSTATION 5  ,Chile,South America,Core Gamer,UPI / Digital Wallet,1,10.0,2498.1,2248.29,1328.96,3.9
+RSG-10355,25-03-2026,March,GTA: The Trilogy - Definitive Edition,  action-adventure ,Ultimate Edition,Steam,Argentina,South America,Online Subscriber,UPI / Digital Wallet,2,5.0,"₹6,995.49",INR 6645.72,3928.29,4.2
+RSG-10551,2026-10-09,October,Grand Theft Auto V: Premium Edition,Action-Adventure,Special Edition,PLAYSTATION 4  ,Mexico,North America,Online Subscriber,PayPal,1,0.0,"₹2,498.10","₹2,498.10",1476.63,3.3
+RSG-10335,15-04-2026,April,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,  xbox series x|s , Mexico,,Core Gamer,UPI,3,0.0,7494.31,7494.31,4429.89,4.7
+RSG-10006,15/08/2026,August,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,Mexico,North America,Collector,Credit Card,1,0.0,1598.43,1598.43,944.83,4.2
+RSG-10046,26/04/2026,April,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Steam,Mexico,,Online Subscriber,UPI / DIGITAL WALLET  ,1,0.0,4997.21,4997.21,2953.85,4.2
+RSG-10575,25/03/2026,March,Red Dead Redemption 2,Action-Adventure,Special Edition,STEAM  ,ITALY  ,Europe,Core Gamer,PAYPAL  ,1,0.0,INR 3997.57,"₹3,997.57",2362.96,4.8
+RSG-10417,22/04/2026,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,USA,North America,Collector,UPI / Digital Wallet,1,0.0,"₹1,598.43","₹1,598.43",944.83,4.4
+RSG-10526,13/01/2026,January,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PlayStation 5,  usa ,North America,Casual Player,Credit Card,1,0.0,"₹3,997.57",INR 3997.57,2362.96,4.0
+RSG-10017,18-04-2026,April,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 5,  uk ,  europe ,Casual Player,DEBIT CARD  ,1,15.0,3997.57,3397.93,2008.52,4.3
+RSG-10049,2026-06-22,June,Max Payne 3,Third-Person Shooter,Special Edition,PC (Rockstar Launcher),Germany,,Core Gamer,Debit Card,1,0.0,1298.53,1298.53,767.56,4.4
+RSG-10598,04-05-2026,May,Red Dead Redemption 2,Action-Adventure,Standard Edition,XBOX SERIES X|S  ,Spain,Europe,Core Gamer,debit card,2,0.0,7995.13,7995.13,4725.92,4.0
+RSG-10564,04-03-2026,March,Red Dead Redemption 2,ACTION-ADVENTURE  ,Special Edition,PlayStation 5,Mexico,North America,Casual Player,UPI / DIGITAL WALLET  ,1,15.0,"₹3,997.57",INR 3397.93,2008.52,4.6
+RSG-10004,08/05/2026,May,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 4,UK  ,Europe,Core Gamer,UPI / Digital Wallet,1,5.0,4997.21,4747.35,2806.16,3.8
+RSG-10350,06/04/2026,April,Red Dead Redemption 2,  action-adventure ,Standard Edition,PlayStation 4,South Korea,Asia,Casual Player,Debit Card,2,10.0,7995.13,7195.62,4253.33,4.5
+RSG-10556,06-08-2026,August,L.A. Noire,Detective / Thriller,Special Edition,  pc (rockstar launcher) ,Canada,North America,Core Gamer,CC,1,10.0,1498.46,1348.62,797.17,4.5
+RSG-10470,2026-10-16,October,Bully: Scholarship Edition,Action-Adventure,Ultimate Edition,PlayStation 4, UK,Europe,Collector,PAYPAL  ,1,5.0,INR 798.71,INR 758.78,448.51,4.5
+RSG-10389,26/07/2026,July,GTA Online: Megalodon Shark Card, In-Game Currency,Digital Pack,PC (Rockstar Launcher),  india ,Asia,Online Subscriber,Credit Card,1,0.0,4997.21,4997.21,2953.85,3.9
+RSG-10465,2026-11-22,November,Red Dead Online: 55 Gold Bars, In-Game Currency,Digital Pack,  steam ,Italy,  europe ,Online Subscriber,PayPal,1,0.0,1598.43,1598.43,944.83,4.5
+RSG-10395,21-11-2026,November,Red Dead Online: 55 Gold Bars,  in-game currency ,Digital Pack,  pc (rockstar launcher) ,France,Europe,Core Gamer,Debit Card,1,5.0,INR 1598.43,1518.51,897.59,4.0
+RSG-10226,14/09/2026,September,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack, PC (Rockstar Launcher),  mexico ,NORTH AMERICA  ,Core Gamer,debit card,1,0.0,4997.21,4997.21,2953.85,4.3
+RSG-10027,13-04-2026,April,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition,PlayStation 4,South Korea,Asia,Online Subscriber,PayPal,2,15.0,"₹6,995.49",5946.17,3514.78,4.1
+RSG-10584,03/08/2026,August,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,XBOX SERIES X|S  ,Canada,North America,Casual Player,debit card,2,0.0,"₹3,196.85",3196.85,1889.66,4.3
+RSG-10264,18-08-2026,August,Red Dead Redemption 2,Action-Adventure,Special Edition, Xbox Series X|S,Germany,Europe,Core Gamer,debit card,1,10.0,3997.57,3597.81,2126.67,3.7
+RSG-10051,07-11-2026,November,GTA: The Trilogy - Definitive Edition,Action-Adventure,Standard Edition,PLAYSTATION 4  ,SAUDI ARABIA  ,MIDDLE EAST  ,Online Subscriber,UPI,2,0.0,INR 6995.49,6995.49,4135.03,
+RSG-10230,2026-02-19,February,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,PlayStation 5,  uk ,Europe,Casual Player,UPI / Digital Wallet,1,0.0,3497.75,INR 3497.75,2067.52,4.7
+RSG-10038,18/10/2026,October,Grand Theft Auto V: Premium Edition,Action-Adventure,Special Edition,PlayStation 5,india ,,Collector,Debit Card,1,10.0,INR 2498.1,2248.29,1328.96,4.5
+RSG-10158,23/08/2026,August,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,Mexico,North America,Collector,PayPal,2,15.0,9994.41,8495.25,5021.54,4.7
+RSG-10238,19/06/2026,June,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Xbox Series X|S,Mexico,North America,Collector,PAYPAL  ,2,5.0,INR 3196.85,3037.01,1795.18,3.8
+RSG-10593,22/05/2026,May,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition, PlayStation 5,Mexico,North America,Casual Player,PayPal,1,5.0,INR 3497.75,3322.86,1964.14,4.5
+RSG-10176,20-04-2026,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  pc (rockstar launcher) ,Mexico,North America,Casual Player,UPI / Digital Wallet,1,0.0,1598.43,1598.43,944.83,4.3
+RSG-10520,2026-06-15,June,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,  playstation 4 ,  spain ,Europe,Online Subscriber,Debit Card,1,0.0,3497.75,3497.75,2067.52,4.4
+RSG-10437,08-04-2026,April,Red Dead Online: 55 Gold Bars,  in-game currency ,Digital Pack,PlayStation 5,Mexico,North America,,PayPal,1,20.0,1598.43,1278.74,755.86,4.2
+RSG-10195,28/04/2026,April,Red Dead Online: 55 Gold Bars,  in-game currency ,Digital Pack,PlayStation 5,Mexico,North America,,Debit Card,1,20.0,1598.43,1278.74,755.86,
+RSG-10522,05/08/2026,August,Max Payne 3,Third-Person Shooter,Ultimate Edition,  playstation 5 ,Canada,NORTH AMERICA  ,Core Gamer,Credit Card,1,,"₹1,298.53",INR 1298.53,767.56,
+RSG-10384,09/07/2026,July,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,PC (ROCKSTAR LAUNCHER)  ,Mexico, North America,, PayPal,1,5.0,1598.43,INR 1518.51,897.59,4.8
+RSG-10597,2026-01-24,January,Bully: Scholarship Edition,  action-adventure ,Special Edition,Steam,Mexico,  north america ,Casual Player,Debit Card,2,0.0,1597.43,INR 1597.43,944.24,5.0
+RSG-10528,27-10-2026,October,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,PlayStation 4,UK,Europe,Collector,PAYPAL  ,1,5.0,3497.75,"₹3,322.86",1964.14,3.8
+RSG-10068,2026-04-25,April,Red Dead Redemption 2,  action-adventure ,Standard Edition,  pc (rockstar launcher) ,France,,Online Subscriber,CREDIT CARD  ,1,5.0,3997.57,3797.69,2244.81,4.0
+RSG-10415,2026-10-25,October,Red Dead Redemption 2, Action-Adventure,Ultimate Edition,PLAYSTATION 4  ,USA,North America,Core Gamer,UPI,1,5.0,INR 3997.57,3797.69,2244.81,4.0
+RSG-10169,2026-08-16,August,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition, Steam,Australia,Oceania,Collector,UPI / DIGITAL WALLET  ,1,20.0,3497.75,2798.2,1654.02,4.4
+RSG-10501,08/09/2026,September,Red Dead Online: 55 Gold Bars, In-Game Currency,Digital Pack,PlayStation 5,SOUTH KOREA  ,Asia,Online Subscriber,UPI / Digital Wallet,1,5.0,"₹1,598.43",1518.51,897.59,4.3
+RSG-10163,2026-04-24,April,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PLAYSTATION 4  ,  mexico ,North America,Casual Player,UPI,1,0.0,4997.21,"₹4,997.21",2953.85,
+RSG-10310,2026-01-07,January,L.A. Noire,Detective / Thriller,Ultimate Edition,PlayStation 5,Spain,EUROPE  ,Casual Player,PAYPAL  ,1,0.0,1498.46,1498.46,885.74,4.7
+RSG-10194,2026-06-12,June,Grand Theft Auto V: Premium Edition,Action-Adventure,Ultimate Edition, Xbox Series X|S,Mexico,North America,Collector,CC,1,5.0,"₹2,498.10",2373.2,1402.8,4.3
+RSG-10153,16-04-2026,April,Red Dead Redemption 2,Action-Adventure,Standard Edition,Xbox Series X|S,CHILE  ,South America,Collector,PayPal,3,15.0,11992.7,10193.79,6025.55,4.6
+RSG-10351,2026-09-02,September,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack, Steam,Germany,Europe,Collector,UPI / Digital Wallet,2,15.0,INR 9994.41,INR 8495.25,5021.54,
+RSG-10361,27-08-2026,August,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,XBOX SERIES X|S  ,Argentina, South America,Core Gamer,debit card,1,0.0,3997.57,3997.57,2362.96,4.1
+RSG-10227,2026-02-06,February,Grand Theft Auto V: Premium Edition,Action-Adventure,Special Edition,  xbox series x|s ,Spain,Europe,Core Gamer,CC,1,0.0,2498.1,2498.1,1476.63,4.5
+RSG-10357,02-02-2026,February,Max Payne 3,Third-Person Shooter,Special Edition,Steam,INDIA  ,ASIA  ,Collector,CC,1,,1298.53,1233.61,729.19,4.4
+RSG-10104,2026-02-15,February,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,  steam ,Germany,  europe ,Casual Player,  debit card ,1,,4997.21,4247.63,2510.77,4.7
+RSG-10420,10/09/2026,September,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,France,Europe,Casual Player,  paypal ,1,0.0,4997.21,4997.21,2953.85,4.0
+RSG-10075,22/08/2026,August,GTA: The Trilogy - Definitive Edition,ACTION-ADVENTURE  ,Special Edition,Xbox Series X|S,Mexico, North America,Online Subscriber,PayPal,1,5.0,"₹3,497.75",3322.86,1964.14,
+RSG-10452,05/03/2026,March,Red Dead Redemption 2,Action-Adventure,Special Edition,  playstation 4 ,SOUTH KOREA  ,Asia,Casual Player,PayPal,1,15.0,"₹3,997.57","₹3,397.93",2008.52,4.7
+RSG-10596,16/07/2026,July,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,Xbox Series X|S,USA  ,NORTH AMERICA  ,Collector,UPI / Digital Wallet,1,15.0,2498.1,2123.39,1255.14,3.4
+RSG-10120,2026-01-05,January,Red Dead Redemption 2,Action-Adventure,Standard Edition,PLAYSTATION 5  ,USA,North America,,UPI / Digital Wallet,1,,3997.57,3997.57,2362.96,4.9
+RSG-10416,2026-08-11,August,GTA: The Trilogy - Definitive Edition, Action-Adventure,Special Edition,PC (Rockstar Launcher),South Korea,Asia,Online Subscriber,Debit Card,1,0.0,"₹3,497.75","₹3,497.75",2067.52,3.9
+RSG-10439,10/08/2026,August,Max Payne 3,Third-Person Shooter,Ultimate Edition,PC (Rockstar Launcher), Argentina,South America,Core Gamer,  debit card ,1,0.0,1298.53,1298.53,767.56,4.0
+RSG-10581,08-02-2026,February,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PlayStation 4, Mexico,North America,Online Subscriber,Debit Card,1,5.0,"₹3,997.57","₹3,797.69",2244.81,4.7
+RSG-10208,17/03/2026,March,Grand Theft Auto V: Premium Edition,ACTION-ADVENTURE  ,Special Edition,Xbox Series X|S,Mexico,North America,Online Subscriber,DEBIT CARD  ,3,0.0,"₹7,494.31",INR 7494.31,4429.89,4.4
+RSG-10358,23/03/2026,March,GTA Online: Megalodon Shark Card,  in-game currency ,Digital Pack,  playstation 4 ,ARGENTINA  ,South America,Core Gamer,PayPal,2,5.0,INR 9994.41,9494.69,5612.31,4.2
+RSG-10527,05-03-2026,March,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,  canada ,North America,Collector,UPI / Digital Wallet,2,15.0,3196.85,"₹2,717.33",1606.21,3.9
+RSG-10366,23/01/2026,January,GTA: The Trilogy - Definitive Edition,Action-Adventure,Standard Edition,Steam,Saudi Arabia,Middle East,Online Subscriber,Credit Card,1,5.0,3497.75,INR 3322.86,1964.14,4.8
+RSG-10434,2026-07-11,July,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,PlayStation 5,Italy,Europe,Online Subscriber,Credit Card,1,15.0,1598.43,1358.66,803.1,4.3
+RSG-10009,03-10-2026,October,GTA: The Trilogy - Definitive Edition,ACTION-ADVENTURE  ,Ultimate Edition,PC (ROCKSTAR LAUNCHER)  ,Italy,EUROPE  ,Collector,PAYPAL  ,1,0.0,"₹3,497.75","₹3,497.75",2067.52,4.1
+RSG-10405,20/09/2026,September,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Xbox Series X|S,Saudi Arabia,Middle East,Online Subscriber,UPI / Digital Wallet,1,0.0,1598.43,1598.43,944.83,
+RSG-10037,17-10-2026,October,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 4,USA,North America,Online Subscriber,UPI / Digital Wallet,1,0.0,4997.21,4997.21,2953.85,4.5
+RSG-10140,2026-11-10,November,Bully: Scholarship Edition,Action-Adventure,Standard Edition,PLAYSTATION 4  ,South Africa,Africa,,PayPal,1,15.0,798.71,INR 678.91,401.3,4.7
+RSG-10254,04-10-2026,October,GTA Online: Megalodon Shark Card, In-Game Currency,Digital Pack,PlayStation 5,Italy,Europe,Online Subscriber,Credit Card,2,15.0,9994.41,"₹8,495.25",5021.54,4.2
+RSG-10304,2026-12-25,December,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 4, France,Europe,Core Gamer,Credit Card,1,10.0,3997.57,"₹3,597.81",2126.67,
+RSG-10529,08/10/2026,October,Red Dead Redemption 2,Action-Adventure,Ultimate Edition, PlayStation 5,Canada,North America,Casual Player,  debit card ,2,15.0,"₹7,995.13",INR 6795.86,4017.03,3.7
+RSG-10060,19/08/2026,August,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 4,  mexico ,  north america ,,PayPal,1,0.0,3997.57,INR 3997.57,2362.96,4.1
+RSG-10112,25/07/2026,July,GTA: The Trilogy - Definitive Edition,ACTION-ADVENTURE  ,Ultimate Edition,PlayStation 5,Mexico,North America,Casual Player,Debit Card,1,15.0,3497.75,2973.08,1757.39,
+RSG-10502,15/11/2026,November,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 4,Italy,EUROPE  ,Collector,Debit Card,1,0.0,INR 3997.57,3997.57,2362.96,4.0
+RSG-10559,01/04/2026,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 5,AUSTRALIA  ,Oceania,Online Subscriber,PAYPAL  ,1,20.0,1598.43,"₹1,278.74",755.86,4.4
+RSG-10381,26/04/2026,April,GTA: The Trilogy - Definitive Edition,Action-Adventure,Standard Edition,PC (Rockstar Launcher),Brazil,South America,Online Subscriber,Credit Card,1,5.0,3497.75,3322.86,1964.14,4.2
+RSG-10263,15/12/2026,December,GTA: The Trilogy - Definitive Edition, Action-Adventure,Standard Edition,Xbox Series X|S,France,Europe,Core Gamer,PayPal,1,15.0,3497.75,2973.08,1757.39,3.8
+RSG-10516,13/08/2026,August,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,STEAM  ,South Korea,Asia,Online Subscriber,debit card,1,15.0,"₹4,997.21","₹4,247.63",2510.77,3.8
+RSG-10298,01/05/2026,May,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,GERMANY  ,  europe ,Collector,PayPal,1,0.0,"₹4,997.21",4997.21,2953.85,4.0
+RSG-10151,08-12-2026,December,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,  playstation 4 ,Canada,  north america ,Online Subscriber,PayPal,2,10.0,7995.13,"₹7,195.62",4253.33,4.1
+RSG-10267,26/01/2026,January,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition,PlayStation 5,Japan,Asia,Casual Player,UPI,1,10.0,3497.75,3147.97,1860.77,
+RSG-10535,10/05/2026,May,Red Dead Redemption 2,Action-Adventure,Special Edition,  playstation 5 , Mexico,North America,Online Subscriber,Credit Card,2,0.0,7995.13,7995.13,4725.92,3.8
+RSG-10360,2026-09-17,September,GTA: The Trilogy - Definitive Edition,Action-Adventure,Standard Edition,Steam,Mexico,NORTH AMERICA  ,Core Gamer,UPI / Digital Wallet,1,0.0,"₹3,497.75","₹3,497.75",2067.52,4.4
+RSG-10547,2026-11-12,November,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,Steam,Mexico,North America,Online Subscriber,  credit card ,1,5.0,3497.75,INR 3322.86,1964.14,4.4
+RSG-10039,2026-08-22,August,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Xbox Series X|S,CHILE  ,South America,Online Subscriber,Debit Card,1,0.0,4997.21,"₹4,997.21",2953.85,4.2
+RSG-10515,25/02/2026,February,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack, PlayStation 5,MEXICO  ,North America,Online Subscriber, PayPal,3,5.0,4795.28,INR 4555.52,2692.77,4.3
+RSG-10308,14-09-2026,September,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition,Xbox Series X|S,Brazil,South America,Online Subscriber,PayPal,2,10.0,7995.13,"₹7,195.62",4253.33,4.0
+RSG-10199,2026-06-25,June,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam,Australia,Oceania,Core Gamer,Debit Card,1,0.0,"₹1,598.43",INR 1598.43,944.83,4.7
+RSG-10498,21-11-2026,November,Grand Theft Auto V: Premium Edition,Action-Adventure,Ultimate Edition,PLAYSTATION 5  ,Spain,Europe,Core Gamer,Credit Card,1,0.0,"₹2,498.10",INR 2498.1,1476.63,4.6
+RSG-10382,10/02/2026,February,Red Dead Redemption 2,Action-Adventure,Standard Edition,PC (ROCKSTAR LAUNCHER)  ,Germany,  europe ,Casual Player,CC,1,0.0,INR 3997.57,INR 3997.57,2362.96,4.4
+RSG-10147,2026-01-12,January,Red Dead Redemption 2,Action-Adventure,Special Edition,Steam,UAE,Middle East,Casual Player,debit card,1,0.0,"₹3,997.57",3997.57,2362.96,4.7
+RSG-10504,25-10-2026,October,Red Dead Redemption 2,  action-adventure ,Standard Edition,PlayStation 4,Mexico, North America,Core Gamer,DEBIT CARD  ,1,0.0,3997.57,INR 3997.57,2362.96,4.8
+RSG-10549,12-12-2026,December,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Xbox Series X|S,Italy,Europe,Online Subscriber,Credit Card,1,0.0,1598.43,"₹1,598.43",944.83,4.6
+RSG-10148,06/11/2026,November,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,Germany,  europe ,Collector,Debit Card,1,20.0,1598.43,1278.74,755.86,4.3
+RSG-10450,20-08-2026,August,Red Dead Redemption 2,Action-Adventure,Special Edition,Steam,Canada,North America,Core Gamer,CC,2,0.0,7995.13,"₹7,995.13",4725.92,4.2
+RSG-10349,2026-04-25,April,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,PlayStation 5,  argentina ,South America,Online Subscriber,UPI / Digital Wallet,1,,3497.75,3497.75,2067.52,
+RSG-10326,15/04/2026,April,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,PlayStation 4,Spain,Europe,Online Subscriber,PayPal,1,0.0,1598.43,1598.43,944.83,4.3
+RSG-10421,23/03/2026,March,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PLAYSTATION 5  ,ITALY  ,Europe,Collector,PayPal,1,10.0,1598.43,"₹1,438.58",850.34,4.1
+RSG-10124,28/05/2026,May,Max Payne 3,Third-Person Shooter,Special Edition,Steam,Argentina,South America,Online Subscriber,Credit Card,1,0.0,1298.53,"₹1,298.53",767.56,3.9
+RSG-10537,13/10/2026,October,Red Dead Online: 55 Gold Bars, In-Game Currency,Digital Pack,PlayStation 5,GERMANY  ,EUROPE  ,Collector,UPI / DIGITAL WALLET  ,1,10.0,INR 1598.43,1438.58,850.34,4.1
+RSG-10097,2026-02-01,February,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,India,Asia,Casual Player, PayPal,1,0.0,1598.43,"₹1,598.43",944.83,4.7
+RSG-10144,12-11-2026,November,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 4,U.A.E,Middle East,Online Subscriber,PayPal,1,10.0,4997.21,"₹4,497.49",2658.47,4.7
+RSG-10240,2026-01-19,January,Red Dead Redemption 2,Action-Adventure,Special Edition,PC (Rockstar Launcher),Japan,Asia,Online Subscriber, PayPal,1,5.0,"₹3,997.57",3797.69,2244.81,3.4
+RSG-10404,25/07/2026,July,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Xbox Series X|S,MEXICO  ,North America,Online Subscriber,UPI / Digital Wallet,1,10.0,4997.21,"₹4,497.49",2658.47,4.8
+RSG-10098,2026-03-14,March,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,  pc (rockstar launcher) ,Japan,Asia,Collector,PayPal,1,5.0,4997.21,"₹4,747.35",2806.16,4.1
+RSG-10372,23/06/2026,June,GTA: The Trilogy - Definitive Edition,Action-Adventure,Standard Edition,Xbox Series X|S,India,Asia,Online Subscriber,Credit Card,1,,"₹3,497.75",3497.75,2067.52,
+RSG-10325,2026-09-25,September,Red Dead Redemption 2,Action-Adventure,Special Edition,PC (Rockstar Launcher),BRAZIL  ,South America,Casual Player,debit card,1,5.0,3997.57,3797.69,2244.81,4.3
+RSG-10280,2026-05-11,May,Bully: Scholarship Edition, Action-Adventure,Special Edition,  playstation 5 ,GERMANY  ,  europe ,Core Gamer, UPI / Digital Wallet,1,0.0,798.71,INR 798.71,472.12,3.9
+RSG-10294,22-02-2026,February,Red Dead Redemption 2,ACTION-ADVENTURE  ,Ultimate Edition,PLAYSTATION 5  ,Spain,EUROPE  ,Core Gamer,PayPal,1,10.0,3997.57,3597.81,2126.67,4.7
+RSG-10588,03/02/2026,February,Max Payne 3,Third-Person Shooter,Standard Edition,Steam, France,Europe,Online Subscriber,DEBIT CARD  ,1,10.0,"₹1,298.53",1168.68,690.81,3.7
+RSG-10123,2026-08-02,August,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition,Steam,Italy, Europe,Online Subscriber,Credit Card,2,0.0,7995.13,7995.13,4725.92,4.4
+RSG-10184,2026-10-09,October,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,South Korea,ASIA  ,Core Gamer,Credit Card,1,0.0,4997.21,4997.21,2953.85,3.7
+RSG-10203,23-09-2026,September,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  steam ,Argentina,South America,Core Gamer,CREDIT CARD  ,1,5.0,1598.43,1518.51,897.59,3.9
+RSG-10324,05/07/2026,July,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PlayStation 5,  germany ,Europe,Casual Player,UPI / DIGITAL WALLET  ,2,10.0,INR 7995.13,7195.62,4253.33,4.8
+RSG-10247,05/09/2026,September,Red Dead Redemption 2,Action-Adventure,Special Edition, Xbox Series X|S,  mexico ,North America,Collector,UPI / DIGITAL WALLET  ,1,20.0,INR 3997.57,3198.05,1890.37,3.9
+RSG-10448,2026-07-04,July,GTA Online: Megalodon Shark Card,  in-game currency ,Digital Pack,Steam,U.S.A., North America,Collector,PAYPAL  ,1,5.0,4997.21,4747.35,2806.16,3.7
+RSG-10031,2026-02-28,February,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,  xbox series x|s , Italy,Europe,Casual Player,UPI / DIGITAL WALLET  ,1,20.0,"₹3,497.75","₹2,798.20",1654.02,4.4
+RSG-10513,14-12-2026,December,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),Canada,North America,Core Gamer,CC,1,5.0,3497.75,3322.86,1964.14,4.7
+RSG-10440,2026-06-17,June,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam,Canada,North America,Casual Player,UPI,1,15.0,INR 1598.43,"₹1,358.66",803.1,4.0
+RSG-10546,2026-01-18,January,L.A. Noire,Detective / Thriller,Special Edition,XBOX SERIES X|S  ,SAUDI ARABIA  ,  middle east ,Collector,PayPal,1,0.0,1498.46,1498.46,885.74,4.1
+RSG-10418,27/08/2026,August,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PLAYSTATION 4  ,UK, Europe,Casual Player,UPI / Digital Wallet,1,10.0,"₹1,598.43",1438.58,850.34,4.5
+RSG-10126,16-09-2026,September,Red Dead Redemption 2,Action-Adventure,Standard Edition,Xbox Series X|S, Australia,Oceania,Online Subscriber,Debit Card,1,15.0,3997.57,3397.93,2008.52,4.3
+RSG-10403,17/10/2026,October,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PlayStation 4,Canada,NORTH AMERICA  ,Core Gamer,PayPal,2,15.0,"₹7,995.13",6795.86,4017.03,4.1
+RSG-10457,14/04/2026,April,Red Dead Redemption 2,  action-adventure ,Special Edition, Xbox Series X|S,Canada,  north america ,Core Gamer,debit card,1,10.0,3997.57,3597.81,2126.67,4.6
+RSG-10443,2026-10-18,October,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),France,Europe,Core Gamer,debit card,1,0.0,4997.21,4997.21,2953.85,4.5
+RSG-10224,11/11/2026,November,Red Dead Redemption 2,  action-adventure ,Special Edition,Steam,Canada,North America,Core Gamer,CC,1,20.0,3997.57,"₹3,198.05",1890.37,4.5
+RSG-10343,10/04/2026,April,Max Payne 3,Third-Person Shooter,Special Edition,Steam,SOUTH AFRICA  ,Africa,Collector,UPI / DIGITAL WALLET  ,1,5.0,"₹1,298.53",1233.61,729.19,4.7
+RSG-10054,02/09/2026,September,L.A. Noire,Detective / Thriller,Special Edition,PlayStation 4, UAE,,Core Gamer,Credit Card,1,0.0,1498.46,1498.46,885.74,4.1
+RSG-10220,28-01-2026,January,Red Dead Online: 55 Gold Bars,  in-game currency ,Digital Pack,Steam,Mexico,North America,Core Gamer,debit card,2,0.0,"₹3,196.85",INR 3196.85,1889.66,
+RSG-10130,2026-07-21,July,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,STEAM  ,UK,,Casual Player,Debit Card,2,5.0,9994.41,9494.69,5612.31,4.7
+RSG-10560,02/09/2026,September,Red Dead Redemption 2,ACTION-ADVENTURE  ,Special Edition,PlayStation 4,Argentina,South America,Online Subscriber,Debit Card,1,15.0,INR 3997.57,"₹3,397.93",2008.52,4.8
+RSG-10423,2026-08-05,August,Red Dead Redemption 2, Action-Adventure,Special Edition,Xbox Series X|S,Mexico,North America,Core Gamer,UPI / Digital Wallet,3,0.0,"₹11,992.70",11992.7,7088.88,4.6
+RSG-10480,01/06/2026,June,GTA: The Trilogy - Definitive Edition,  action-adventure ,Special Edition,PlayStation 5,Mexico,North America,Online Subscriber,  debit card ,1,0.0,3497.75,INR 3497.75,2067.52,4.5
+RSG-10562,01-04-2026,April,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 4,Spain,EUROPE  ,Collector,PayPal,1,10.0,4997.21,"₹4,497.49",2658.47,4.5
+RSG-10425,27/02/2026,February,Grand Theft Auto V: Premium Edition,  action-adventure ,Special Edition,PC (Rockstar Launcher),  south korea ,Asia,,Credit Card,2,0.0,4996.21,4996.21,2953.26,4.7
+RSG-10101,14-03-2026,March,L.A. Noire,Detective / Thriller,Special Edition, Steam,USA,North America,Casual Player, PayPal,1,0.0,1498.46,1498.46,885.74,4.8
+RSG-10432,2026-11-20,November,L.A. Noire,Detective / Thriller,Standard Edition, Xbox Series X|S,Argentina,  south america ,Collector,PayPal,2,20.0,2996.92,2397.54,1417.19,4.4
+RSG-10387,2026-09-24,September,Grand Theft Auto V: Premium Edition,Action-Adventure,Ultimate Edition,Steam,South Africa,Africa,Collector,UPI,3,5.0,7494.31,7119.6,4208.4,4.1
+RSG-10599,11/05/2026,May,Red Dead Redemption 2,Action-Adventure,Special Edition,STEAM  ,Argentina,South America,Collector,Debit Card,2,5.0,"₹7,995.13",INR 7595.37,4489.62,4.4
+RSG-10295,28-02-2026,February,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack, PlayStation 4,United Kingdom,Europe,Collector,Credit Card,2,15.0,9994.41,8495.25,5021.54,4.0
+RSG-10268,03-04-2026,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,Mexico,North America,,UPI / DIGITAL WALLET  ,1,5.0,1598.43,1518.51,897.59,4.3
+RSG-10495,2026-05-01,May,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition,Steam,France,Europe,Casual Player,debit card,2,0.0,6995.49,6995.49,4135.03,5.0
+RSG-10445,02/06/2026,June,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PC (ROCKSTAR LAUNCHER)  ,Mexico,North America,Casual Player,PayPal,1,0.0,"₹3,997.57",3997.57,2362.96,4.1
+RSG-10113,2026-04-02,April,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,PlayStation 5,INDIA  ,Asia,Core Gamer,Debit Card,2,0.0,6995.49,6995.49,4135.03,4.2
+RSG-10180,02-05-2026,May,GTA Online: Megalodon Shark Card,  in-game currency ,Digital Pack,  playstation 5 ,India,  asia ,Collector,PayPal,1,0.0,4997.21,4997.21,2953.85,4.4
+RSG-10451,2026-05-02,May,Red Dead Redemption 2,Action-Adventure,Standard Edition,Xbox Series X|S,JAPAN  ,Asia,Online Subscriber,Debit Card,1,5.0,3997.57,3797.69,2244.81,4.8
+RSG-10494,2026-09-05,September,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam,India,Asia,Collector,UPI,2,0.0,3196.85,INR 3196.85,1889.66,3.8
+RSG-10482,10/10/2026,October,Max Payne 3,Third-Person Shooter,Special Edition, PC (Rockstar Launcher),GERMANY  , Europe,Core Gamer,UPI / Digital Wallet,1,15.0,1298.53,1103.75,652.43,4.1
+RSG-10374,06/02/2026,February,Red Dead Redemption 2,Action-Adventure,Special Edition,PC (Rockstar Launcher),JAPAN  ,ASIA  ,Collector,  credit card ,2,,7995.13,7995.13,4725.92,4.3
+RSG-10315,01-03-2026,March,GTA: The Trilogy - Definitive Edition,  action-adventure ,Ultimate Edition,PC (Rockstar Launcher),India,Asia,Collector,  debit card ,1,0.0,"₹3,497.75",3497.75,2067.52,3.8
+RSG-10152,01/03/2026,March,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,Steam,SPAIN  , Europe,Collector,UPI / Digital Wallet,1,0.0,1598.43,INR 1598.43,944.83,
+RSG-10172,05/03/2026,March,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,PlayStation 5,MEXICO  ,North America,Collector,Credit Card,1,0.0,INR 1598.43,1598.43,944.83,5.0
+RSG-10234,26/05/2026,May,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,Xbox Series X|S,Germany,Europe,Casual Player,CC,1,,3997.57,3597.81,2126.67,3.6
+RSG-10307,14/02/2026,February,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,  playstation 5 ,  mexico ,North America,Core Gamer,PAYPAL  ,1,0.0,3997.57,3997.57,2362.96,4.0
+RSG-10458,2026-06-09,June,Red Dead Redemption 2,ACTION-ADVENTURE  ,Special Edition,PlayStation 4,Argentina,,Casual Player,Credit Card,2,5.0,7995.13,7595.37,4489.62,3.9
+RSG-10165,04-08-2026,August,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 5,ITALY  ,Europe,Collector,  upi / digital wallet ,3,5.0,4795.28,4555.52,2692.77,4.5
+RSG-10318,27-11-2026,November,GTA: The Trilogy - Definitive Edition,  action-adventure ,Special Edition,Xbox Series X|S,Mexico,North America,Core Gamer,debit card,1,0.0,"₹3,497.75",3497.75,2067.52,4.4
+RSG-10137,08/11/2026,November,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 5,UK,Europe,Online Subscriber,CC,1,15.0,1598.43,INR 1358.66,803.1,4.5
+RSG-10411,2026-08-26,August,Bully: Scholarship Edition,  action-adventure ,Standard Edition,PlayStation 5,  france ,Europe,Online Subscriber,Credit Card,1,10.0,INR 798.71,718.84,424.91,4.5
+RSG-10198,03-10-2026,October,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,Xbox Series X|S,  usa ,  north america ,Collector,Credit Card,2,20.0,INR 7995.13,6396.11,3780.74,5.0
+RSG-10571,16/08/2026,August,Red Dead Online: 55 Gold Bars,  in-game currency ,Digital Pack,Steam,CANADA  ,North America,Collector,Credit Card,1,0.0,1598.43,"₹1,598.43",944.83,4.4
+RSG-10259,08/08/2026,August,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 4,  uk , Europe,Casual Player,Debit Card,1,0.0,4997.21,INR 4997.21,2953.85,4.3
+RSG-10233,21/01/2026,January,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,  steam ,Saudi Arabia,Middle East,,CREDIT CARD  ,1,20.0,3997.57,3198.05,1890.37,4.4
+RSG-10116,2026-02-06,February,Bully: Scholarship Edition,Action-Adventure,Special Edition,Steam,India,ASIA  ,Online Subscriber,PayPal,1,0.0,₹798.71,₹798.71,472.12,3.9
+RSG-10121,2026-03-23,March,GTA Online: Megalodon Shark Card,IN-GAME CURRENCY  ,Digital Pack,PlayStation 5,MEXICO  ,NORTH AMERICA  ,Core Gamer,  debit card ,1,10.0,4997.21,4497.49,2658.47,3.9
+RSG-10464,2026-10-23,October,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,Japan,Asia,Casual Player,PayPal,1,10.0,INR 4997.21,"₹4,497.49",2658.47,4.9
+RSG-10508,22-09-2026,September,Red Dead Redemption 2,Action-Adventure,Standard Edition,  playstation 4 ,Japan,Asia,Online Subscriber,Credit Card,1,10.0,3997.57,3597.81,2126.67,4.8
+RSG-10377,09/05/2026,May,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,PC (Rockstar Launcher),Mexico,North America,Collector,CC,1,0.0,"₹3,497.75",3497.75,2067.52,4.3
+RSG-10385,12/01/2026,January,L.A. Noire,Detective / Thriller,Standard Edition,Xbox Series X|S,UAE,,Collector,Credit Card,2,15.0,"₹2,996.92",2547.39,1505.76,3.8
+RSG-10225,08/07/2026,July,L.A. Noire,Detective / Thriller,Special Edition,XBOX SERIES X|S  ,India,  asia ,Casual Player,CREDIT CARD  ,1,0.0,1498.46,1498.46,885.74,4.4
+RSG-10586,2026-05-12,May,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,PC (Rockstar Launcher),ITALY  ,Europe,Core Gamer,PAYPAL  ,1,5.0,INR 2498.1,"₹2,373.20",1402.8,4.9
+RSG-10489,26/02/2026,February,GTA: The Trilogy - Definitive Edition, Action-Adventure,Standard Edition,Xbox Series X|S,AUSTRALIA  ,Oceania,Casual Player,  debit card ,1,0.0,3497.75,3497.75,2067.52,4.5
+RSG-10348,10/01/2026,January,Red Dead Online: 55 Gold Bars,  in-game currency ,Digital Pack,PC (Rockstar Launcher),USA  ,North America,Core Gamer,PayPal,1,10.0,INR 1598.43,1438.58,850.34,4.4
+RSG-10128,27-12-2026,December,Red Dead Online: 55 Gold Bars, In-Game Currency,Digital Pack,Steam,United Kingdom,Europe,Casual Player, Credit Card,1,0.0,INR 1598.43,INR 1598.43,944.83,4.3
+RSG-10079,24-05-2026,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam, Australia,Oceania,Online Subscriber,Credit Card,3,0.0,"₹4,795.28",4795.28,2834.49,
+RSG-10446,2026-02-18,February,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),  india ,Asia,Online Subscriber,Debit Card,1,0.0,3997.57,"₹3,997.57",2362.96,3.9
+RSG-10286,13/10/2026,October,Max Payne 3,Third-Person Shooter,Ultimate Edition,PC (Rockstar Launcher),United Kingdom,Europe,Collector, Debit Card,1,,1298.53,1038.83,614.05,4.2
+RSG-10570,2026-08-21,August,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PC (Rockstar Launcher),Spain,Europe,Casual Player,Credit Card,1,10.0,"₹1,598.43",INR 1438.58,850.34,4.1
+RSG-10044,2026-05-09,May,Red Dead Redemption 2,  action-adventure ,Special Edition,STEAM  ,Mexico,North America,Casual Player,UPI,1,5.0,INR 3997.57,3797.69,2244.81,4.6
+RSG-10108,05/03/2026,March,GTA: The Trilogy - Definitive Edition,Action-Adventure,Standard Edition,PC (Rockstar Launcher),  uk ,Europe,Casual Player,Debit Card,2,5.0,INR 6995.49,6645.72,3928.29,
+RSG-10523,26/10/2026,October,Red Dead Redemption 2, Action-Adventure,Special Edition,Steam,  spain ,Europe,Core Gamer,UPI / Digital Wallet,1,0.0,3997.57,"₹3,997.57",2362.96,4.9
+RSG-10557,27/08/2026,August,Red Dead Redemption 2,Action-Adventure,Special Edition,PC (Rockstar Launcher),  mexico ,North America,Core Gamer,debit card,3,0.0,"₹11,992.70",11992.7,7088.88,4.6
+RSG-10134,01-06-2026,June,Red Dead Online: 55 Gold Bars,  in-game currency ,Digital Pack,PlayStation 4,Canada,North America,Core Gamer,  paypal ,2,0.0,3196.85,3196.85,1889.66,4.4
+RSG-10441,19-04-2026,April,Grand Theft Auto V: Premium Edition,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),Saudi Arabia,Middle East,Core Gamer,PayPal,1,0.0,2498.1,2498.1,1476.63,4.2
+RSG-10062,02-09-2026,September,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,France,,Core Gamer,UPI / Digital Wallet,2,0.0,3196.85,"₹3,196.85",1889.66,4.3
+RSG-10045,2026-08-24,August,Red Dead Redemption 2,ACTION-ADVENTURE  ,Special Edition,PLAYSTATION 4  ,Saudi Arabia,Middle East,Online Subscriber,UPI / DIGITAL WALLET  ,1,5.0,3997.57,"₹3,797.69",2244.81,3.8
+RSG-10170,02/09/2026,September,L.A. Noire, Detective / Thriller,Ultimate Edition,  steam ,Japan,Asia,Core Gamer,CC,1,0.0,1498.46,1498.46,885.74,4.5
+RSG-10066,2026-12-07,December,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Xbox Series X|S,Germany,EUROPE  ,Casual Player,PAYPAL  ,1,5.0,1598.43,1518.51,897.59,4.1
+RSG-10284,28-01-2026,January,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,  argentina ,SOUTH AMERICA  ,Casual Player,DEBIT CARD  ,1,0.0,1598.43,1598.43,944.83,5.0
+RSG-10086,06/04/2026,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Xbox Series X|S,Germany,Europe,Online Subscriber,UPI / DIGITAL WALLET  ,1,5.0,"₹1,598.43","₹1,518.51",897.59,4.1
+RSG-10243,21/09/2026,September,Red Dead Online: 55 Gold Bars, In-Game Currency,Digital Pack,PC (Rockstar Launcher),Canada,North America,Core Gamer,PayPal,1,5.0,1598.43,"₹1,518.51",897.59,4.1
+RSG-10187,09-08-2026,August,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  playstation 4 ,South Korea,Asia,Online Subscriber,Debit Card,1,10.0,1598.43,"₹1,438.58",850.34,4.1
+RSG-10327,28-04-2026,April,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Xbox Series X|S,GERMANY  , Europe,Casual Player, Debit Card,2,10.0,"₹9,994.41","₹8,994.97",5316.93,3.9
+RSG-10160,24-01-2026,January,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,Xbox Series X|S,Germany,Europe,Collector,debit card,3,10.0,10493.24,9443.91,5582.3,
+RSG-10013,22-09-2026,September,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  playstation 5 ,Japan,Asia,Collector,Credit Card,1,5.0,1598.43,"₹1,518.51",897.59,4.4
+RSG-10036,2026-07-22,July,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PlayStation 4,Germany, Europe,Casual Player,PAYPAL  ,3,0.0,11992.7,11992.7,7088.88,4.5
+RSG-10029,04/01/2026,January,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,Steam,  spain ,Europe,Casual Player,DEBIT CARD  ,1,10.0,"₹3,997.57",INR 3597.81,2126.67,4.0
+RSG-10171,13/11/2026,November,Red Dead Online: 55 Gold Bars,  in-game currency ,Digital Pack,STEAM  ,  japan , Asia,Core Gamer,Credit Card,1,0.0,1598.43,1598.43,944.83,4.1
+RSG-10143,23/04/2026,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Xbox Series X|S,CHILE  ,South America,Core Gamer,  credit card ,1,0.0,1598.43,"₹1,598.43",944.83,4.4
+RSG-10237,13-08-2026,August,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),India,Asia,Casual Player,Debit Card,3,15.0,11992.7,INR 10193.79,6025.55,4.7
+RSG-10497,19-02-2026,February,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack, PlayStation 4,  uk ,Europe,Core Gamer,PayPal,1,0.0,INR 1598.43,1598.43,944.83,4.1
+RSG-10517,03-09-2026,September,Red Dead Redemption 2,  action-adventure ,Special Edition,PlayStation 4,Mexico,  north america ,Casual Player,PayPal,1,10.0,3997.57,"₹3,597.81",2126.67,
+RSG-10580,01-02-2026,February,Grand Theft Auto V: Premium Edition,Action-Adventure,Special Edition,Xbox Series X|S,Mexico,,Online Subscriber,DEBIT CARD  ,1,5.0,"₹2,498.10",INR 2373.2,1402.8,4.5
+RSG-10222,03-05-2026,May,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,Xbox Series X|S,Spain,  europe ,Collector,debit card,3,0.0,INR 11992.7,11992.7,7088.88,4.5
+RSG-10591,01-02-2026,February,GTA Online: Megalodon Shark Card, In-Game Currency,Digital Pack,Xbox Series X|S,UK,Europe,Online Subscriber,  debit card ,1,5.0,4997.21,4747.35,2806.16,4.4
+RSG-10096,19/06/2026,June,Red Dead Redemption 2,Action-Adventure,Standard Edition,  xbox series x|s , Mexico,NORTH AMERICA  ,Core Gamer,Debit Card,1,0.0,3997.57,3997.57,2362.96,3.7
+RSG-10052,14/01/2026,January,GTA: The Trilogy - Definitive Edition, Action-Adventure,Standard Edition,Xbox Series X|S,Australia,Oceania,Online Subscriber,UPI / Digital Wallet,1,15.0,INR 3497.75,2973.08,1757.39,4.1
+RSG-10241,2026-01-25,January,Red Dead Redemption 2,Action-Adventure,Standard Edition,PLAYSTATION 4  ,Saudi Arabia, Middle East,Collector,UPI / Digital Wallet,2,20.0,7995.13,6396.11,3780.74,4.4
+RSG-10525,2026-04-15,April,Grand Theft Auto V: Premium Edition,Action-Adventure,Special Edition,PC (Rockstar Launcher),  argentina ,SOUTH AMERICA  ,Casual Player,CC,3,0.0,7494.31,7494.31,4429.89,3.7
+RSG-10352,15/02/2026,February,GTA: The Trilogy - Definitive Edition,ACTION-ADVENTURE  ,Special Edition,Xbox Series X|S,France,Europe,Online Subscriber,UPI,1,0.0,3497.75,3497.75,2067.52,4.0
+RSG-10533,05/04/2026,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Xbox Series X|S,FRANCE  ,Europe,Online Subscriber,UPI / Digital Wallet,2,,"₹3,196.85",INR 2717.33,1606.21,3.8
+RSG-10179,2026-09-14,September,L.A. Noire,Detective / Thriller,Ultimate Edition,PlayStation 4,Canada,North America,Online Subscriber,PayPal,2,0.0,2996.92,2996.92,1771.48,4.8
+RSG-10461,07/10/2026,October,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),Spain,Europe,Online Subscriber, PayPal,1,,"₹4,997.21",INR 4247.63,2510.77,4.0
+RSG-10543,2026-08-07,August,Red Dead Redemption 2,Action-Adventure,Special Edition,PC (Rockstar Launcher),South Africa,Africa,Online Subscriber,UPI / Digital Wallet,1,10.0,INR 3997.57,"₹3,597.81",2126.67,4.5
+RSG-10042,01-01-2026,January,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  pc (rockstar launcher) ,Spain, Europe,,UPI / Digital Wallet,1,10.0,"₹1,598.43",1438.58,850.34,4.4
+RSG-10572,2026-02-17,February,GTA: The Trilogy - Definitive Edition,Action-Adventure,Standard Edition,PlayStation 5,South Korea,Asia,Casual Player,debit card,2,0.0,INR 6995.49,6995.49,4135.03,4.6
+RSG-10539,03/05/2026,May,GTA: The Trilogy - Definitive Edition, Action-Adventure,Special Edition,PLAYSTATION 5  ,Brazil,South America,Core Gamer,PayPal,1,15.0,"₹3,497.75",2973.08,1757.39,3.6
+RSG-10207,21/07/2026,July,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 5,Germany, Europe,Online Subscriber, PayPal,2,,3196.85,2717.33,1606.21,4.6
+RSG-10393,23-09-2026,September,Red Dead Redemption 2,Action-Adventure,Ultimate Edition, Xbox Series X|S,Spain,Europe,Online Subscriber,Credit Card,1,10.0,INR 3997.57,3597.81,2126.67,4.3
+RSG-10283,17/03/2026,March,Grand Theft Auto V: Premium Edition,Action-Adventure,Special Edition,Steam,Australia,Oceania,Core Gamer,CC,1,5.0,"₹2,498.10",2373.2,1402.8,4.5
+RSG-10359,03-02-2026,February,GTA Online: Megalodon Shark Card, In-Game Currency,Digital Pack,  playstation 5 ,Italy,Europe,Collector,debit card,1,0.0,"₹4,997.21",INR 4997.21,2953.85,4.1
+RSG-10398,03/10/2026,October,L.A. Noire, Detective / Thriller,Standard Edition,Xbox Series X|S,Canada, North America,Collector,debit card,1,10.0,INR 1498.46,INR 1348.62,797.17,4.4
+RSG-10255,2026-11-20,November,Red Dead Redemption 2,Action-Adventure,Special Edition,  xbox series x|s ,South Korea,Asia,Casual Player,Credit Card,1,15.0,3997.57,"₹3,397.93",2008.52,4.6
+RSG-10518,04/10/2026,October,Grand Theft Auto V: Premium Edition,ACTION-ADVENTURE  ,Standard Edition,PlayStation 4,Italy,Europe,Online Subscriber,UPI / Digital Wallet,1,0.0,INR 2498.1,2498.1,1476.63,4.2
+RSG-10218,24-08-2026,August,Bully: Scholarship Edition,Action-Adventure,Ultimate Edition,STEAM  ,Mexico,NORTH AMERICA  ,Online Subscriber,UPI / Digital Wallet,1,10.0,798.71,₹718.84,424.91,4.1
+RSG-10005,2026-07-23,July,Red Dead Redemption 2,Action-Adventure,Special Edition,PLAYSTATION 4  ,  mexico ,North America,Online Subscriber,UPI / Digital Wallet,3,20.0,INR 11992.7,9594.16,5671.11,4.1
+RSG-10550,2026-01-19,January,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 5,Argentina,South America,Casual Player,CC,2,0.0,3196.85,"₹3,196.85",1889.66,
+RSG-10099,2026-04-22,April,Grand Theft Auto V: Premium Edition,ACTION-ADVENTURE  ,Standard Edition,Xbox Series X|S,Argentina,South America,Collector,debit card,3,0.0,7494.31,7494.31,4429.89,4.4
+RSG-10407,2026-10-23,October,GTA Online: Megalodon Shark Card,IN-GAME CURRENCY  ,Digital Pack,Steam,U.S.A.,North America,Core Gamer,PayPal,1,20.0,4997.21,3997.77,2363.08,4.6
+RSG-10503,23/05/2026,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack, PlayStation 4,JAPAN  ,  asia ,Online Subscriber,UPI / DIGITAL WALLET  ,1,5.0,1598.43,1518.51,897.59,4.1
+RSG-10048,14-05-2026,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam,Germany,Europe,Online Subscriber,CC,1,0.0,1598.43,INR 1598.43,944.83,3.9
+RSG-10033,16-04-2026,April,Red Dead Redemption 2,Action-Adventure,Standard Edition,PC (Rockstar Launcher),Germany,Europe,Collector,PayPal,1,20.0,"₹3,997.57","₹3,198.05",1890.37,4.3
+RSG-10201,2026-12-20,December,Red Dead Redemption 2, Action-Adventure,Ultimate Edition,Steam,Saudi Arabia,  middle east ,Core Gamer,UPI,1,15.0,3997.57,3397.93,2008.52,4.9
+RSG-10135,08-09-2026,September,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PC (Rockstar Launcher),U.S.A.,,Core Gamer,Credit Card,1,0.0,"₹1,598.43",1598.43,944.83,4.6
+RSG-10028,18/02/2026,February,Max Payne 3,Third-Person Shooter,Standard Edition,PC (ROCKSTAR LAUNCHER)  ,GERMANY  ,Europe,Collector,PAYPAL  ,1,0.0,1298.53,"₹1,298.53",767.56,4.4
+RSG-10541,07/12/2026,December,GTA: The Trilogy - Definitive Edition,Action-Adventure,Special Edition,PlayStation 4,South Korea,ASIA  ,Casual Player,Debit Card,1,10.0,"₹3,497.75","₹3,147.97",1860.77,4.3
+RSG-10231,03-08-2026,August,L.A. Noire,  detective / thriller ,Special Edition,Steam,  mexico ,North America,Casual Player,DEBIT CARD  ,2,20.0,2996.92,INR 2397.54,1417.19,
+RSG-10490,21-10-2026,October,Red Dead Redemption 2,ACTION-ADVENTURE  ,Ultimate Edition,PlayStation 5, Spain,Europe,Core Gamer, PayPal,1,0.0,"₹3,997.57","₹3,997.57",2362.96,3.7
+RSG-10379,02/12/2026,December,Red Dead Redemption 2,  action-adventure ,Ultimate Edition, PlayStation 4,Canada,North America,Collector,UPI / Digital Wallet,1,0.0,3997.57,3997.57,2362.96,4.8
+RSG-10289,2026-04-03,April,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Steam,Spain,,Core Gamer,PayPal,1,10.0,4997.21,"₹4,497.49",2658.47,4.4
+RSG-10419,2026-04-14,April,Red Dead Redemption 2,ACTION-ADVENTURE  ,Special Edition,PC (Rockstar Launcher),France,Europe,Core Gamer,UPI / DIGITAL WALLET  ,3,0.0,11992.7,11992.7,7088.88,4.2
+RSG-10392,10-05-2026,May,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack, Steam,Brazil,South America,Online Subscriber,UPI / Digital Wallet,3,5.0,14991.62,14242.04,8418.47,4.8
+RSG-10499,15-04-2026,April,Red Dead Redemption 2,ACTION-ADVENTURE  ,Ultimate Edition,PlayStation 5, Spain,Europe,Online Subscriber,  paypal ,2,10.0,7995.13,7195.62,4253.33,3.9
+RSG-10139,2026-11-06,November,Red Dead Redemption 2,Action-Adventure,Special Edition,PLAYSTATION 4  , USA,North America,Core Gamer,UPI / Digital Wallet,2,0.0,7995.13,INR 7995.13,4725.92,4.0
+RSG-10063,2026-01-03,January,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,Mexico,North America,Core Gamer,UPI / Digital Wallet,1,0.0,1598.43,"₹1,598.43",944.83,4.5
+RSG-10472,2026-09-27,September,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PlayStation 5,  argentina ,South America,Collector,CC,1,5.0,"₹3,997.57","₹3,797.69",2244.81,4.8
+RSG-10129,13/02/2026,February,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack, PlayStation 4,Italy,Europe,Core Gamer,Credit Card,1,10.0,1598.43,"₹1,438.58",850.34,4.4
+RSG-10420,10/09/2026,September,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,France,Europe,Casual Player,  paypal ,1,0.0,4997.21,4997.21,2953.85,4.0
+RSG-10521,2026-07-27,July,Grand Theft Auto V: Premium Edition,ACTION-ADVENTURE  ,Standard Edition,PlayStation 5,  canada ,North America,Online Subscriber,PayPal,1,10.0,2498.1,2248.29,1328.96,
+RSG-10065,2026-01-20,January,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,Steam,Mexico,North America,Collector,PayPal,2,5.0,INR 4996.21,4746.4,2805.6,
+RSG-10015,2026-03-09,March,Red Dead Redemption 2,Action-Adventure,Ultimate Edition, Xbox Series X|S,Italy,,Casual Player,PayPal,1,20.0,3997.57,3198.05,1890.37,4.7
+RSG-10157,2026-09-03,September,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Xbox Series X|S,  australia ,OCEANIA  ,Casual Player,debit card,2,,9994.41,"₹8,994.97",5316.93,4.7
+RSG-10041,2026-10-11,October,GTA: The Trilogy - Definitive Edition,Action-Adventure,Standard Edition,PlayStation 4,Mexico,NORTH AMERICA  ,,UPI,1,10.0,3497.75,3147.97,1860.77,4.1
+RSG-10493,03/04/2026,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  steam ,Australia,  oceania ,Core Gamer,UPI / Digital Wallet,3,15.0,4795.28,4075.99,2409.32,4.3
+RSG-10380,2026-07-27,July,Red Dead Redemption 2,ACTION-ADVENTURE  ,Special Edition,Steam,  argentina ,South America,Online Subscriber,UPI / Digital Wallet,1,0.0,"₹3,997.57",INR 3997.57,2362.96,4.5
+RSG-10188,03/12/2026,December,Red Dead Redemption 2,Action-Adventure,Special Edition,PC (Rockstar Launcher),  australia ,  oceania ,Online Subscriber,PayPal,1,0.0,"₹3,997.57","₹3,997.57",2362.96,4.1
+RSG-10217,08-07-2026,July,Red Dead Online: 55 Gold Bars, In-Game Currency,Digital Pack,Steam, UAE,Middle East,Core Gamer, PayPal,1,10.0,"₹1,598.43",1438.58,850.34,4.9
+RSG-10053,28/02/2026,February,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),Germany,Europe,Online Subscriber, Credit Card,2,,INR 9994.41,"₹8,994.97",5316.93,4.0
+RSG-10338,2026-04-25,April,Red Dead Redemption 2,ACTION-ADVENTURE  ,Ultimate Edition,PlayStation 4,Mexico,North America,Core Gamer,PAYPAL  ,1,0.0,INR 3997.57,3997.57,2362.96,4.1
+RSG-10296,25/05/2026,May,L.A. Noire,Detective / Thriller,Ultimate Edition, PlayStation 4,France,Europe,Casual Player,debit card,1,5.0,1498.46,1423.54,841.45,4.7
+RSG-10252,2026-07-18,July,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PC (Rockstar Launcher),Argentina,South America,Online Subscriber,  paypal ,1,0.0,4997.21,4997.21,2953.85,4.4
+RSG-10462,2026-05-14,May,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 5,Italy,Europe,Online Subscriber,  upi / digital wallet ,1,0.0,"₹4,997.21",4997.21,2953.85,4.5
+RSG-10456,2026-05-27,May,Bully: Scholarship Edition,Action-Adventure,Standard Edition,Xbox Series X|S,Spain,Europe,Collector,Credit Card,1,0.0,798.71,₹798.71,472.12,4.2
+RSG-10235,15/02/2026,February,Red Dead Redemption 2, Action-Adventure,Ultimate Edition,PlayStation 4,Japan,ASIA  ,Collector,DEBIT CARD  ,1,0.0,3997.57,3997.57,2362.96,4.4
+RSG-10270,09/10/2026,October,GTA: The Trilogy - Definitive Edition,  action-adventure ,Standard Edition, PlayStation 5,Spain,  europe ,Collector,UPI / Digital Wallet,1,0.0,"₹3,497.75",3497.75,2067.52,4.0
+RSG-10202,2026-10-09,October,GTA: The Trilogy - Definitive Edition,  action-adventure ,Special Edition,  playstation 5 ,Italy,Europe,Collector,debit card,1,15.0,3497.75,2973.08,1757.39,4.5
+RSG-10162,2026-08-04,August,Grand Theft Auto V: Premium Edition,Action-Adventure,Special Edition,PlayStation 5,  mexico ,  north america ,Collector,Credit Card,3,10.0,"₹7,494.31",6744.88,3986.9,4.4
+RSG-10402,2026-09-08,September,L.A. Noire,Detective / Thriller,Standard Edition,PC (Rockstar Launcher),  france ,Europe,Casual Player, Debit Card,1,0.0,"₹1,498.46",1498.46,885.74,3.9
+RSG-10477,2026-06-02,June,GTA Online: Megalodon Shark Card,IN-GAME CURRENCY  ,Digital Pack,PLAYSTATION 4  ,USA, North America,Casual Player,UPI,1,0.0,"₹4,997.21",INR 4997.21,2953.85,4.8
+RSG-10106,2026-04-17,April,L.A. Noire,DETECTIVE / THRILLER  ,Special Edition, PlayStation 4,Mexico,North America,Collector,CC,2,0.0,2996.92,2996.92,1771.48,4.4
+RSG-10390,14-04-2026,April,L.A. Noire,  detective / thriller ,Special Edition,PlayStation 5,SOUTH KOREA  ,Asia,Collector,PayPal,1,5.0,1498.46,1423.54,841.45,4.5
+RSG-10002,08/01/2026,January,Grand Theft Auto V: Premium Edition,ACTION-ADVENTURE  ,Standard Edition,PC (Rockstar Launcher),Argentina,South America,Core Gamer,Debit Card,1,0.0,2498.1,INR 2498.1,1476.63,4.6
+RSG-10576,06/10/2026,October,Bully: Scholarship Edition,  action-adventure ,Special Edition,PlayStation 5,Spain,Europe,Online Subscriber,PayPal,2,0.0,1597.43,INR 1597.43,944.24,3.5
+RSG-10081,2026-01-19,January,Red Dead Redemption 2,Action-Adventure,Special Edition,PlayStation 5,MEXICO  ,North America,Online Subscriber,  upi / digital wallet ,1,0.0,3997.57,3997.57,2362.96,
+RSG-10206,08-06-2026,June,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PC (Rockstar Launcher),MEXICO  ,North America,Online Subscriber,Credit Card,1,0.0,1598.43,1598.43,944.83,4.2
+RSG-10035,24-04-2026,April,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),  australia ,Oceania,Casual Player,UPI / Digital Wallet,1,0.0,3497.75,3497.75,2067.52,4.4
+RSG-10509,2026-11-17,November,GTA: The Trilogy - Definitive Edition,Action-Adventure,Ultimate Edition,PC (Rockstar Launcher),Mexico,North America,Online Subscriber,UPI / DIGITAL WALLET  ,1,15.0,"₹3,497.75",2973.08,1757.39,4.1
+RSG-10428,21/02/2026,February,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 4,Brazil,  south america ,Collector,PayPal,1,0.0,4997.21,4997.21,2953.85,4.3
+RSG-10455,23-05-2026,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,Saudi Arabia,,Collector,Debit Card,1,10.0,1598.43,1438.58,850.34,4.8
+RSG-10367,03/03/2026,March,GTA: The Trilogy - Definitive Edition,Action-Adventure,Standard Edition,Xbox Series X|S,  canada ,  north america ,Casual Player,UPI / Digital Wallet,1,10.0,3497.75,3147.97,1860.77,4.4
+RSG-10092,2026-02-22,February,Red Dead Redemption 2,Action-Adventure,Special Edition,Xbox Series X|S,UK,,Core Gamer,Credit Card,1,0.0,3997.57,3997.57,2362.96,4.5
+RSG-10340,09-12-2026,December,Max Payne 3,Third-Person Shooter,Special Edition,PlayStation 4, Germany,Europe,Casual Player,PAYPAL  ,1,10.0,1298.53,1168.68,690.81,4.2
+RSG-10565,2026-09-20,September,GTA: The Trilogy - Definitive Edition, Action-Adventure,Special Edition,Xbox Series X|S,India,Asia,Collector,PayPal,2,0.0,6995.49,6995.49,4135.03,4.0
+RSG-10346,10/07/2026,July,Grand Theft Auto V: Premium Edition,Action-Adventure,Standard Edition,PlayStation 5,  uk ,Europe,Collector,Debit Card,1,15.0,2498.1,2123.39,1255.14,4.6
+RSG-10242,2026-05-21,May,L.A. Noire,DETECTIVE / THRILLER  ,Standard Edition,PLAYSTATION 4  ,Mexico,NORTH AMERICA  ,,UPI / Digital Wallet,1,0.0,1498.46,1498.46,885.74,4.0
+RSG-10014,28/04/2026,April,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 5,Brazil,South America,Core Gamer,debit card,1,5.0,1598.43,1518.51,897.59,4.2
+RSG-10316,19/07/2026,July,GTA: The Trilogy - Definitive Edition,  action-adventure ,Ultimate Edition,Steam,UK  ,Europe,Collector,CC,1,0.0,3497.75,3497.75,2067.52,4.3
+RSG-10388,16/05/2026,May,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Steam,UK, Europe,Collector,PayPal,1,10.0,INR 4997.21,INR 4497.49,2658.47,
+RSG-10274,2026-09-24,September,Red Dead Redemption 2,  action-adventure ,Ultimate Edition,PlayStation 4,Germany,  europe ,Core Gamer,Credit Card,1,10.0,3997.57,INR 3597.81,2126.67,4.2
+RSG-10167,09-11-2026,November,Red Dead Redemption 2,Action-Adventure,Standard Edition,  pc (rockstar launcher) ,France,Europe,Collector,  upi / digital wallet ,3,5.0,INR 11992.7,11393.06,6734.44,3.8
+RSG-10110,2026-08-23,August,Grand Theft Auto V: Premium Edition,Action-Adventure,Special Edition,Steam,USA,North America,Online Subscriber,debit card,1,5.0,INR 2498.1,2373.2,1402.8,
+RSG-10485,26/12/2026,December,L.A. Noire,Detective / Thriller,Ultimate Edition,PlayStation 5,Australia,Oceania,Collector, Credit Card,3,0.0,4495.39,4495.39,2657.23,4.3
+RSG-10078,11/05/2026,May,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  playstation 5 , Brazil,South America,Collector,UPI / Digital Wallet,1,5.0,1598.43,"₹1,518.51",897.59,3.7
+RSG-10505,17-08-2026,August,Grand Theft Auto V: Premium Edition,Action-Adventure,Special Edition,Xbox Series X|S,india ,Asia,Core Gamer, Credit Card,1,0.0,2498.1,2498.1,1476.63,3.6
+RSG-10244,2026-08-26,August,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,Steam,  italy ,EUROPE  ,Core Gamer,PayPal,2,0.0,"₹3,196.85","₹3,196.85",1889.66,4.7
+RSG-10567,15/10/2026,October,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,PlayStation 4,SPAIN  ,Europe,Casual Player,UPI,1,0.0,"₹1,598.43","₹1,598.43",944.83,3.7
+RSG-10563,2026-05-01,May,Red Dead Redemption 2,Action-Adventure,Special Edition,Steam, Japan, Asia,Casual Player,Credit Card,1,10.0,3997.57,3597.81,2126.67,4.8
+RSG-10190,08-09-2026,September,Red Dead Redemption 2,  action-adventure ,Special Edition,  playstation 4 ,Saudi Arabia,Middle East,Core Gamer, PayPal,1,0.0,3997.57,INR 3997.57,2362.96,4.7
+RSG-10476,2026-05-04,May,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,PlayStation 4, USA,North America,Casual Player,  upi / digital wallet ,1,20.0,4997.21,3997.77,2363.08,4.4
+RSG-10511,22/07/2026,July,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Xbox Series X|S,Italy,Europe,Core Gamer,Debit Card,2,20.0,9994.41,"₹7,995.53",4726.16,4.0
+RSG-10059,07/01/2026,January,Red Dead Online: 55 Gold Bars, In-Game Currency,Digital Pack,Xbox Series X|S,FRANCE  , Europe,Casual Player,CC,2,0.0,3196.85,3196.85,1889.66,
+RSG-10475,07/03/2026,March,Bully: Scholarship Edition,Action-Adventure,Special Edition,Xbox Series X|S,UAE,Middle East,Collector,UPI / Digital Wallet,1,15.0,INR 798.71,₹678.91,401.3,4.1
+RSG-10561,01/04/2026,April,Red Dead Redemption 2, Action-Adventure,Standard Edition,PlayStation 4,Japan,Asia,Online Subscriber,Credit Card,1,15.0,INR 3997.57,3397.93,2008.52,4.6
+RSG-10253,2026-11-22,November,Red Dead Redemption 2,ACTION-ADVENTURE  ,Special Edition,Xbox Series X|S,Canada,North America,Online Subscriber,PayPal,1,5.0,3997.57,3797.69,2244.81,4.3
+RSG-10022,13/03/2026,March,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack, Steam,Canada,North America,,PayPal,1,10.0,INR 4997.21,INR 4497.49,2658.47,4.6
+RSG-10314,03/11/2026,November,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack, Steam,South Korea,Asia,Core Gamer,debit card,1,10.0,"₹1,598.43",1438.58,850.34,4.3
+RSG-10460,05-08-2026,August,GTA Online: Megalodon Shark Card, In-Game Currency,Digital Pack,PlayStation 5,UK,  europe ,Core Gamer,Credit Card,1,15.0,4997.21,4247.63,2510.77,4.0
+RSG-10161,09/08/2026,August,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  xbox series x|s ,Japan,  asia ,Collector,UPI / Digital Wallet,1,10.0,1598.43,1438.58,850.34,4.3
+RSG-10277,2026-01-15,January,Red Dead Redemption 2, Action-Adventure,Special Edition,PC (Rockstar Launcher),Brazil,South America,Core Gamer,DEBIT CARD  ,1,5.0,3997.57,3797.69,2244.81,4.6
+RSG-10192,2026-03-17,March,Red Dead Redemption 2,Action-Adventure,Special Edition, Steam,Mexico,North America,Collector,UPI / Digital Wallet,1,10.0,3997.57,INR 3597.81,2126.67,4.6
+RSG-10386,26-05-2026,May,Red Dead Online: 55 Gold Bars,IN-GAME CURRENCY  ,Digital Pack,  xbox series x|s ,MEXICO  ,  north america ,Online Subscriber,DEBIT CARD  ,1,20.0,"₹1,598.43",INR 1278.74,755.86,4.5
+RSG-10414,10/08/2026,August,GTA Online: Megalodon Shark Card,IN-GAME CURRENCY  ,Digital Pack,Steam,  italy ,Europe,Online Subscriber,Debit Card,1,5.0,4997.21,4747.35,2806.16,4.2
+RSG-10492,20-05-2026,May,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Steam,Spain,Europe,Online Subscriber,PayPal,1,10.0,"₹4,997.21",4497.49,2658.47,4.1
+RSG-10344,2026-07-22,July,GTA: The Trilogy - Definitive Edition,  action-adventure ,Special Edition,PlayStation 4,Italy,Europe,Core Gamer,Debit Card,1,10.0,3497.75,INR 3147.97,1860.77,4.3
+RSG-10309,02-10-2026,October,Red Dead Redemption 2,Action-Adventure,Standard Edition,Steam,Mexico,North America,Core Gamer,CC,1,10.0,3997.57,3597.81,2126.67,4.4
+RSG-10131,06-06-2026,June,Red Dead Redemption 2,Action-Adventure,Standard Edition,Xbox Series X|S,UK,EUROPE  ,Online Subscriber,PayPal,1,0.0,3997.57,3997.57,2362.96,4.1
+RSG-10100,11-07-2026,July,L.A. Noire,DETECTIVE / THRILLER  ,Ultimate Edition,Xbox Series X|S, Mexico, North America,Casual Player,UPI / Digital Wallet,2,0.0,2996.92,INR 2996.92,1771.48,4.3
+RSG-10373,20/12/2026,December,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,XBOX SERIES X|S  ,U.S.A.,North America,Casual Player,Debit Card,1,10.0,INR 1598.43,1438.58,850.34,4.5
+RSG-10088,28-06-2026,June,Red Dead Redemption 2,Action-Adventure,Ultimate Edition,PlayStation 5,Italy,  europe ,Casual Player,debit card,1,0.0,3997.57,3997.57,2362.96,4.0
+RSG-10459,2026-09-19,September,Red Dead Online: 55 Gold Bars, In-Game Currency,Digital Pack,Steam,Japan,Asia,Casual Player,Debit Card,2,15.0,3196.85,2717.33,1606.21,4.5
+RSG-10331,02-02-2026,February,Red Dead Redemption 2,Action-Adventure,Standard Edition,  xbox series x|s ,Germany,Europe,Collector, Credit Card,1,0.0,3997.57,3997.57,2362.96,3.7
+RSG-10215,2026-08-18,August,Red Dead Online: 55 Gold Bars,In-Game Currency,Digital Pack,  playstation 4 ,Spain,  europe ,Online Subscriber,Debit Card,1,10.0,"₹1,598.43","₹1,438.58",850.34,4.3
+RSG-10467,22-02-2026,February,GTA Online: Megalodon Shark Card,In-Game Currency,Digital Pack,Xbox Series X|S,Canada,NORTH AMERICA  ,Online Subscriber,UPI,1,0.0,INR 4997.21,4997.21,2953.85,4.5
+RSG-10122,14-02-2026,February,Red Dead Redemption 2,  action-adventure ,Ultimate Edition,PlayStation 4,South Korea,Asia,Online Subscriber,Debit Card,2,15.0,"₹7,995.13",6795.86,4017.03,4.6
+RSG-10021,2026-10-07,October,Red Dead Redemption 2, Action-Adventure,Special Edition, Xbox Series X|S,Mexico,  north america ,Casual Player,DEBIT CARD  ,1,20.0,3997.57,3198.05,1890.37,4.7
+RSG-10072,22-12-2026,December,L.A. Noire,DETECTIVE / THRILLER  ,Special Edition,  xbox series x|s ,Argentina,South America,Core Gamer, UPI / Digital Wallet,1,5.0,1498.46,1423.54,841.45,4.8
+RSG-10107,2026-09-27,September,Red Dead Redemption 2,Action-Adventure,Standard Edition,  xbox series x|s ,  uk ,EUROPE  ,Casual Player,UPI / Digital Wallet,1,10.0,"₹3,997.57",3597.81,2126.67,4.5
+RSG-10271,2026-04-04,April,Red Dead Redemption 2,  action-adventure ,Special Edition,PC (Rockstar Launcher),Mexico,  north america ,Casual Player,Credit Card,2,0.0,7995.13,7995.13,4725.92,4.4
+RSG-10436,2026-11-04,November,Red Dead Redemption 2,ACTION-ADVENTURE  ,Standard Edition,Xbox Series X|S,Argentina,South America,Online Subscriber,  debit card ,1,5.0,"₹3,997.57","₹3,797.69",2244.81,4.1
+RSG-10103,2026-03-07,March,Max Payne 3,Third-Person Shooter,Ultimate Edition,PlayStation 4,Canada,North America,Collector,Debit Card,1,15.0,"₹1,298.53",1103.75,652.43,3.8
