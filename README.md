@@ -10,6 +10,10 @@
   <b>An interactive business intelligence dashboard exploring sales, profitability and global performance across Rockstar Games titles.</b>
 </p>
 
+## 🖼️ Dashboard Preview
+
+![Rockstar Games Dashboard](dashboard.png)
+
 ## 📌 Project Overview
 This project presents an interactive Power BI dashboard designed to analyze Rockstar Games' sales performance across different game titles, countries and genres.
 It transforms sales data into meaningful visual insights through KPI cards, charts and interactive filtering.
@@ -57,18 +61,17 @@ The dashboard aims to answer the following questions:
   <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
   <img src="https://img.shields.io/badge/DAX-Data%20Modeling-blue?style=for-the-badge" />
 </p>
+
 - Microsoft Power BI Desktop
 - Data Analysis
 - Data Visualization
 - DAX Measures
 
 ## 💡 Key Insights
-The dashboard enables users to explore:
-- Sales performance across individual game titles.
-- Monthly changes in net sales.
-- Differences in sales contribution across countries.
-- Genre-wise sales distribution.
-- Overall profitability and player rating metrics.
+- Total net sales of ₹2.27M from 600 orders, with a 59.11% profit margin.
+- October had the highest monthly net sales (272K) and December the lowest (69K).
+- Action-Adventure contributed the most (55.85%), followed by In-Game Currency (41.92%).
+- Average player rating is 4.33.
 
 ## 🏁 Conclusion
 This project demonstrates how Power BI can be used to convert raw sales data into an interactive business intelligence dashboard.
