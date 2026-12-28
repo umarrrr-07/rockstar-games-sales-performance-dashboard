@@ -12,7 +12,7 @@
 
 ## 🖼️ Dashboard Preview
 
-![Rockstar Games Dashboard](dashboard.png)
+![Rockstar Games Dashboard](Dashboard.png)
 
 ## 📌 Project Overview
 This project presents an interactive Power BI dashboard designed to analyze Rockstar Games' sales performance across different game titles, countries and genres.
